@@ -1,5 +1,131 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <Folder Browseable="True" Group="Explorer" Name="Euclid" Searchable="True">
+  <Place Angle="0" AngularSize="0" Constellation="DRA" DataSetType="Sky" Dec="71.60635654675534" Magnitude="0" Name="Mosaic of Euclid observations in the northern sky (DR1-Foundation)" Opacity="100" RA="11.869969550468152" Rotation="0" Thumbnail="https://data1.wwtassets.org/feeds/euclid/ensci_euclid20261112c/thumb.jpg" ZoomLevel="239.07882102162176">
+    <Description>This mosaic from ESA’s Euclid space telescope is based on data released on 12 November 2026 as part of Euclid’s first major data release: DR1-Foundation. The mosaic comprises 740 observations collected in autumn 2024 and spring 2025 as part of the Euclid Wide Survey, and covers 367 deg2 of the northern sky.
+
+The mosaic is nearly 500 gigapixels in size. The small but especially bright oval standing out to the lower left is the spiral galaxy Messier 81, embedded within a wispy tangle of blue-hued clouds (dusty filaments known as ‘galactic cirrus’). Messier 81 lies around 12 million light-years away – close enough for Euclid’s sharp optics to capture its individual stars – and lies at the centre of the Messier 81 group (a group of around 38 galaxies).
+
+[Technical details: This colour image was obtained by combining VIS data and NISP photometry in Y, J, and H bands. VIS and NISP enable observing astronomical sources in four different wavelength ranges. Aesthetics choices led to a combination of these four bands to be cast onto the traditional Red-Green-Blue colour channels used to represent images on our digital screens (RGB). The blue, green, red channels capture the Universe seen by Euclid around the wavelength 0.7, 1.1, 1.3, and 1.7 micron respectively. In the image, the stars have six prominent spikes due to how light interacts with the optical system of the telescope in the process of diffraction. The empty regions within the mosaic were intentionally avoided during the survey due to the presence of very bright stars, which would ‘blind’ Euclid’s sensitive instrumentation. The tilted rectangles in the picture mark regions heavily hit by X-rays and therefore masked out during processing.]</Description>
+    <ForegroundImageSet>
+      <ImageSet BandPass="Multi" BaseDegreesPerTile="45.51152121841728" BaseTileLevel="0" BottomsUp="False" CenterX="178.0428262419132" CenterY="71.60431900957795" DataSetType="Sky" ElevationModel="False" FileType=".png" Generic="False" Name="Mosaic of Euclid observations in the northern sky (DR1-Foundation)" OffsetX="0.0026607966718366115" OffsetY="-0.00125081227527412" Projection="Tan" QuadTreeMap="" Rotation="161.3057622766299" Sparse="True" StockSet="False" TileLevels="6" Url="https://data1.wwtassets.org/feeds/euclid/ensci_euclid20261112c/L{1}X{2}Y{3}.png" WidthFactor="2" Xbands="Visible,IR" Xdominant_band="IR" Xastropix_ids="ensci|euclid20261112c" Xcorepipe_ids="euclid|ensci_euclid20261112c">
+        <Credits>ESA/Euclid/Euclid Consortium/NASA, image processing by J.-C. Cuillandre and E. Bertin, CC BY-SA 3.0 IGO</Credits>
+        <CreditsUrl>https://euclid.caltech.edu/image/euclid20261112c-mosaic-of-euclid-observations-in-the-northern-sky-dr1-foundation</CreditsUrl>
+        <ThumbnailUrl>https://data1.wwtassets.org/feeds/euclid/ensci_euclid20261112c/thumb.jpg</ThumbnailUrl>
+      </ImageSet>
+    </ForegroundImageSet>
+  </Place>
+  <Place Angle="0" AngularSize="0" Constellation="HOR" DataSetType="Sky" Dec="-46.299697810849494" Magnitude="0" Name="Euclid view of the Horologium Supercluster" Opacity="100" RA="3.338006734776059" Rotation="0" Thumbnail="https://data1.wwtassets.org/feeds/euclid/ensci_euclid20261112f/thumb.jpg" ZoomLevel="200.60572821380842">
+    <Description>On 12 November 2026, ESA’s Euclid space telescope released its first major batch of data: DR1-Foundation. As part of this very large data release, Euclid observed this huge and fascinating patch of southern sky. The image comprises a total of 370 observations gathered over 18 days in autumn 2024 and spring 2025, and covers a sky area of 148 deg2 (around 740 times the size of the full Moon).
+
+This patch of sky contains the Horologium supercluster of galaxies, which lies around 800 million light-years away from us and is made up of more than 30 smaller galaxy clusters. Countless galaxies can be seen in this Euclid image, along with other star clusters and galaxies lying nearer to us in the foreground, and incredibly distant objects from the early Universe in the background (as far as 10 billion light-years away).
+
+Two prominent bright galaxies can be seen to the top of the frame; these are the ring galaxy NGC 1291 (below) and the lenticular galaxy NGC 1316 (above), which also displays beautiful streams of stars (a result of interactions with several nearby galactic companions).
+
+[Technical details: This colour image was obtained by combining VIS data and NISP photometry in Y, J, and H bands. VIS and NISP enable observing astronomical sources in four different wavelength ranges. Aesthetics choices led to a combination of these four bands to be cast onto the traditional Red-Green-Blue colour channels used to represent images on our digital screens (RGB). The blue, green, red channels capture the Universe seen by Euclid around the wavelength 0.7, 1.1, 1.3, and 1.7 micron respectively. In the image, the stars have six prominent spikes due to how light interacts with the optical system of the telescope in the process of diffraction. The empty regions within the mosaic were intentionally avoided during the survey due to the presence of very bright stars, which would ‘blind’ Euclid’s sensitive instrumentation. The tilted rectangles in the picture mark regions heavily hit by X-rays and therefore masked out during processing.]</Description>
+    <ForegroundImageSet>
+      <ImageSet BandPass="Multi" BaseDegreesPerTile="22.75620534961115" BaseTileLevel="0" BottomsUp="False" CenterX="50.07010102164089" CenterY="-46.29969781084949" DataSetType="Sky" ElevationModel="False" FileType=".png" Generic="False" Name="Euclid view of the Horologium Supercluster" Projection="Tan" QuadTreeMap="" Rotation="0.08684274796883672" Sparse="True" StockSet="False" TileLevels="6" Url="https://data1.wwtassets.org/feeds/euclid/ensci_euclid20261112f/L{1}X{2}Y{3}.png" WidthFactor="2" Xbands="Visible,IR" Xdominant_band="IR" Xastropix_ids="ensci|euclid20261112f" Xcorepipe_ids="euclid|ensci_euclid20261112f">
+        <Credits>ESA/Euclid/Euclid Consortium/NASA, image processing by J.-C. Cuillandre and E. Bertin, CC BY-SA 3.0 IGO</Credits>
+        <CreditsUrl>https://euclid.caltech.edu/image/euclid20261112f-euclid-view-of-the-horologium-supercluster</CreditsUrl>
+        <ThumbnailUrl>https://data1.wwtassets.org/feeds/euclid/ensci_euclid20261112f/thumb.jpg</ThumbnailUrl>
+      </ImageSet>
+    </ForegroundImageSet>
+  </Place>
+  <Place Angle="0" AngularSize="0" Constellation="ERI" DataSetType="Sky" Dec="-41.14889821555738" Magnitude="0" Name="The ring galaxy NGC 1291, as seen by Euclid" Opacity="100" RA="3.282851577596394" Rotation="0" Thumbnail="https://data1.wwtassets.org/feeds/euclid/ensci_euclid20261112g/thumb.jpg" ZoomLevel="29.941765474796064">
+    <Description>On 12 November 2026, ESA’s Euclid space telescope released its first major batch of data: DR1-Foundation. As part of this very large data release Euclid observed NGC 1291, a striking ring galaxy lying around 33 million light-years away from us.
+
+This image took Euclid about 1.5 days to acquire and covers a sky area of 14 deg2 (70 times the size of the full Moon). It captures not only NGC 1291 but a few companions, including the galaxy cluster Abell 3122 (centre-left) and a blue spiral galaxy named MCG-07-07-007 (right).</Description>
+    <ForegroundImageSet>
+      <ImageSet BandPass="Multi" BaseDegreesPerTile="5.426457707400658" BaseTileLevel="0" BottomsUp="False" CenterX="49.242773663945904" CenterY="-41.14889821555738" DataSetType="Sky" ElevationModel="False" FileType=".png" Generic="False" Name="The ring galaxy NGC 1291, as seen by Euclid" OffsetY="-0.00016560234702760798" Projection="Tan" QuadTreeMap="" Rotation="0.5691936143175685" Sparse="True" StockSet="False" TileLevels="6" Url="https://data1.wwtassets.org/feeds/euclid/ensci_euclid20261112g/L{1}X{2}Y{3}.png" WidthFactor="2" Xbands="Visible,IR" Xdominant_band="IR" Xastropix_ids="ensci|euclid20261112g" Xcorepipe_ids="euclid|ensci_euclid20261112g">
+        <Credits>ESA/Euclid/Euclid Consortium/NASA, image processing by J.-C. Cuillandre and E. Bertin, CC BY-SA 3.0 IGO</Credits>
+        <CreditsUrl>https://euclid.caltech.edu/image/euclid20261112g-the-ring-galaxy-ngc-1291-as-seen-by-euclid</CreditsUrl>
+        <ThumbnailUrl>https://data1.wwtassets.org/feeds/euclid/ensci_euclid20261112g/thumb.jpg</ThumbnailUrl>
+      </ImageSet>
+    </ForegroundImageSet>
+  </Place>
+  <Place Angle="0" AngularSize="0" Constellation="UMA" DataSetType="Sky" Dec="69.00002659148463" Magnitude="0" Name="Euclid views the core of the Messier 81 galaxy group" Opacity="100" RA="9.980006284538096" Rotation="0" Thumbnail="https://data1.wwtassets.org/feeds/euclid/ensci_euclid20261112d/thumb.jpg" ZoomLevel="7.650063851738067">
+    <Description>On 12 November 2026, ESA’s Euclid space telescope released its first major batch of data: DR1-Foundation.
+
+As part of this very large data release, Euclid observed the beautiful core of the Messier 81 galaxy group, part of which is shown here. The group’s largest galaxy, Messier 81, lies to the right, with the smaller NGC 3077 to the left, and other smaller members scattered across the frame. Wispy blue-hued cloud can also be seen – these filaments of foreground cloud are known as ‘galactic cirrus’, and are part of our own home galaxy.
+
+Messier 81 is a ‘grand design’ spiral galaxy, meaning that it has a bright centre and well-defined spiral arms rich in gas and dust. Its immense gravity influences the galaxies near to it, including NGC 3077. It triggers bursts of active star formation within these galactic neighbours and alters their shape over time. The Messier 81 galaxy group lies around 12 million light-years away from us.
+
+This image covers an area of sky around five times as big as the full Moon (around 1 deg2), and took Euclid just over an hour to capture.</Description>
+    <ForegroundImageSet>
+      <ImageSet BandPass="Multi" BaseDegreesPerTile="1.3653447292688072" BaseTileLevel="0" BottomsUp="False" CenterX="149.70009426807144" CenterY="69.00002659148463" DataSetType="Sky" ElevationModel="False" FileType=".png" Generic="False" Name="Euclid views the core of the Messier 81 galaxy group" Projection="Tan" QuadTreeMap="" Rotation="2.2398647696705678e-05" Sparse="True" StockSet="False" TileLevels="6" Url="https://data1.wwtassets.org/feeds/euclid/ensci_euclid20261112d/L{1}X{2}Y{3}.png" WidthFactor="2" Xbands="Visible,IR" Xdominant_band="IR" Xastropix_ids="ensci|euclid20261112d" Xcorepipe_ids="euclid|ensci_euclid20261112d">
+        <Credits>ESA/Euclid/Euclid Consortium/NASA, image processing by J.-C. Cuillandre and E. Bertin, CC BY-SA 3.0 IGO</Credits>
+        <CreditsUrl>https://euclid.caltech.edu/image/euclid20261112d-euclid-views-the-core-of-the-messier-81-galaxy-group</CreditsUrl>
+        <ThumbnailUrl>https://data1.wwtassets.org/feeds/euclid/ensci_euclid20261112d/thumb.jpg</ThumbnailUrl>
+      </ImageSet>
+    </ForegroundImageSet>
+  </Place>
+  <Place Angle="0" AngularSize="0" Constellation="HOR" DataSetType="Sky" Dec="-52.46999468603505" Magnitude="0" Name="Euclid’s view of rich galaxy cluster Abell 3128" Opacity="100" RA="3.51493210001631" Rotation="0" Thumbnail="https://data1.wwtassets.org/feeds/euclid/ensci_euclid20261112i/thumb.jpg" ZoomLevel="0.8603810413604702">
+    <Description>On 12 November 2026, ESA’s Euclid space telescope released its first major batch of data: DR1-Foundation. As part of this very large data release Euclid observed Abell 3128, a cluster of hundreds of galaxies lying around 800 million light-years away from us. Abell 3128 is one of the richest members of the Horologium supercluster of galaxies, which is itself made up of more than 30 smaller galaxy clusters.
+
+Abell 3128 is home to a great many galactic residents, as captured here, including whirling spirals and fuzzy ellipticals. A wonderful celestial object can be seen directly at the image’s centre: a strong gravitational lens, where the light travelling to us from a more distant galaxy has been warped by a massive object in the foreground, creating beautiful blue arcs and stretched-out shapes on the sky.
+
+This frame shows a fraction of not only Abell 3128 but another galaxy cluster named ACT-CL J0330-5227; while in reality the two clusters are separated by a huge distance of around 5 billion light-years, they overlap here in our line of sight.
+
+The image took Euclid about 70 minutes to acquire and covers a sky area of 0.12 deg2 (just over half the size of the full Moon). It shows Euclid’s powers at maximum resolution.</Description>
+    <ForegroundImageSet>
+      <ImageSet BandPass="Multi" BaseDegreesPerTile="0.22760344786822742" BaseTileLevel="0" BottomsUp="False" CenterX="52.72398150024465" CenterY="-52.46999468603505" DataSetType="Sky" ElevationModel="False" FileType=".png" Generic="False" Name="Euclid’s view of rich galaxy cluster Abell 3128" Projection="Tan" QuadTreeMap="" Rotation="-90.12389174479212" Sparse="True" StockSet="False" TileLevels="5" Url="https://data1.wwtassets.org/feeds/euclid/ensci_euclid20261112i/L{1}X{2}Y{3}.png" WidthFactor="2" Xbands="Visible,IR" Xdominant_band="IR" Xastropix_ids="ensci|euclid20261112i" Xcorepipe_ids="euclid|ensci_euclid20261112i">
+        <Credits>ESA/Euclid/Euclid Consortium/NASA, image processing by J.-C. Cuillandre and E. Bertin, CC BY-SA 3.0 IGO</Credits>
+        <CreditsUrl>https://euclid.caltech.edu/image/euclid20261112i-euclid-s-view-of-rich-galaxy-cluster-abell-3128</CreditsUrl>
+        <ThumbnailUrl>https://data1.wwtassets.org/feeds/euclid/ensci_euclid20261112i/thumb.jpg</ThumbnailUrl>
+      </ImageSet>
+    </ForegroundImageSet>
+  </Place>
+  <Place Angle="0" AngularSize="0" Constellation="ERI" DataSetType="Sky" Dec="-41.10802909955319" Magnitude="0" Name="Euclid’s close-up view of NGC 1291" Opacity="100" RA="3.288465285854838" Rotation="0" Thumbnail="https://data1.wwtassets.org/feeds/euclid/ensci_euclid20261112h/thumb.jpg" ZoomLevel="2.5349552232204164">
+    <Description>On 12 November 2026, ESA’s Euclid space telescope released its first major batch of data: DR1-Foundation. As part of this very large data release Euclid observed NGC 1291, a striking ring galaxy lying around 33 million light-years away from us.
+
+This image took Euclid about 70 minutes to acquire and covers a sky area of 0.11 deg2 (around half the size of the full Moon).
+
+It shows Euclid’s powers at maximum resolution; the ethereal disc and centre of NGC 1291 are captured in great detail, set against a backdrop of far more distant galaxies (the most distant of which show up in red). Stars are still actively forming within NGC 1291, and can be seen as small blue-hued dots.</Description>
+    <ForegroundImageSet>
+      <ImageSet BandPass="Multi" BaseDegreesPerTile="0.4551569370169087" BaseTileLevel="0" BottomsUp="False" CenterX="49.32697928782257" CenterY="-41.10802909955319" DataSetType="Sky" ElevationModel="False" FileType=".png" Generic="False" Name="Euclid’s close-up view of NGC 1291" Projection="Tan" QuadTreeMap="" Rotation="-0.09500918572425673" Sparse="True" StockSet="False" TileLevels="6" Url="https://data1.wwtassets.org/feeds/euclid/ensci_euclid20261112h/L{1}X{2}Y{3}.png" WidthFactor="2" Xbands="Visible,IR" Xdominant_band="IR" Xastropix_ids="ensci|euclid20261112h" Xcorepipe_ids="euclid|ensci_euclid20261112h">
+        <Credits>ESA/Euclid/Euclid Consortium/NASA, image processing by J.-C. Cuillandre and E. Bertin, CC BY-SA 3.0 IGO</Credits>
+        <CreditsUrl>https://euclid.caltech.edu/image/euclid20261112h-euclid-s-close-up-view-of-ngc-1291</CreditsUrl>
+        <ThumbnailUrl>https://data1.wwtassets.org/feeds/euclid/ensci_euclid20261112h/thumb.jpg</ThumbnailUrl>
+      </ImageSet>
+    </ForegroundImageSet>
+  </Place>
+  <Place Angle="0" AngularSize="0" Constellation="UMA" DataSetType="Sky" Dec="69.0099804378483" Magnitude="0" Name="The hazy disc of Messier 81, spied by Euclid" Opacity="100" RA="9.951997400724673" Rotation="0" Thumbnail="https://data1.wwtassets.org/feeds/euclid/ensci_euclid20261112e/thumb.jpg" ZoomLevel="1.5878045941802705">
+    <Description>On 12 November 2026, ESA’s Euclid space telescope released its first major batch of data: DR1-Foundation. As part of this very large data release, Euclid observed the core of the Messier 81 galaxy group, part of which is shown here.
+
+This image demonstrates Euclid’s full resolution, revealing the sheer amount of detail the mission is capturing about our skies.
+
+The haze dominating the right side of the frame is the star-filled disc of Messier 81, the largest galaxy in the group. It shows how Euclid clearly captured individual stars within this disc.
+
+Many background galaxies are visible across this image, including red-hued galaxies lying far from us and distant spirals with blue swirling arms. The loose collection of blue stars seen just left of centre is a dwarf irregular galaxy known as Holmberg IX. Gravitational interactions between Messier 81 and Messier 82 may have sparked star formation in this galaxy.
+
+The Messier 81 galaxy group lies around 12 million light-years away from us.</Description>
+    <ForegroundImageSet>
+      <ImageSet BandPass="Multi" BaseDegreesPerTile="0.45511242794099366" BaseTileLevel="0" BottomsUp="False" CenterX="149.2799610108701" CenterY="69.0099804378483" DataSetType="Sky" ElevationModel="False" FileType=".png" Generic="False" Name="The hazy disc of Messier 81, spied by Euclid" Projection="Tan" QuadTreeMap="" Rotation="0.7492070628109515" Sparse="True" StockSet="False" TileLevels="6" Url="https://data1.wwtassets.org/feeds/euclid/ensci_euclid20261112e/L{1}X{2}Y{3}.png" WidthFactor="2" Xbands="Visible,IR" Xdominant_band="IR" Xastropix_ids="ensci|euclid20261112e" Xcorepipe_ids="euclid|ensci_euclid20261112e">
+        <Credits>ESA/Euclid/Euclid Consortium/NASA, image processing by J.-C. Cuillandre and E. Bertin, CC BY-SA 3.0 IGO</Credits>
+        <CreditsUrl>https://euclid.caltech.edu/image/euclid20261112e-the-hazy-disc-of-messier-81-spied-by-euclid</CreditsUrl>
+        <ThumbnailUrl>https://data1.wwtassets.org/feeds/euclid/ensci_euclid20261112e/thumb.jpg</ThumbnailUrl>
+      </ImageSet>
+    </ForegroundImageSet>
+  </Place>
+  <Place Angle="0" AngularSize="0" Constellation="SGR" DataSetType="Sky" Dec="-29.369014919328393" Magnitude="0" Name="Euclid’s galactic bulge survey" Opacity="100" RA="17.882468413132806" Rotation="0" Thumbnail="https://data1.wwtassets.org/feeds/euclid/ensci_euclid20260624a/thumb.jpg" ZoomLevel="25.499863680643244">
+    <Description>This six-gigapixel view of the galactic bulge is the largest high-resolution photo ever made of our Milky Way galaxy’s centre in visible light. It was taken on 23 March 2025 by the European Space Agency’s Euclid space telescope.
+
+This version shows the full survey area, with edge effects from the 3x3 pointing pattern of Euclid's visible camera.
+
+The galactic bulge – the central region of our galaxy – is a vast, tightly packed structure filled mainly with old, cooler stars, giving it its characteristic yellow color. Seen from some 26 000 light-years away, Euclid observes the galaxy’s centre through a complex foreground of material along its line of sight.
+
+This ultra-wide view towards the bulge reveals not only stars, but also seemingly empty dark regions. The dark patches are not devoid of stars: they mark dense, dust-rich molecular clouds that absorb and scatter light from the bulge behind them. As Euclid looks through two of the Milky Way’s spiral arms, it also encounters regions of active star formation, traced by newly formed, massive blue stars. Their intense ultraviolet radiation ionises surrounding hydrogen gas, producing the faint red glow clearly visible in one region.
+
+Euclid covered 4.8 square degrees of the sky with this image, corresponding to 22 times the area of the full Moon as seen from Earth. The image has been rotated counterclockwise compared to the celestial projection: north is to the left and east is down.
+
+Technical details: The Euclid galactic bulge survey was conducted in early 2025 using Euclid’s optical camera VIS (monochromatic, one color). These are first and foremost Euclid images, defined by Euclid’s crisp resolution and spectacularly wide field of view; the colors were added using observations captured in the summer of 2025 with the Canada-France-Hawai'i Telescope’s MegaCam camera (CFHT-Megacam) in Hawai’i. The colors captured by MegaCam are in optical light through three broad-band filters (u, g, and r) overlapping the very broad VIS band over the r-band. The appearance of the most luminous stars in these images looks different than those generated from Euclid-only images, with additional diffraction spikes and a subtle halo around the very bright stars. This a consequence of combining Euclid VIS data, for their sensitivity and sharpness, and CFHT-MegaCam for the colors. Subtle differences in optical design of the two telescopes become apparent for the brighter objects.</Description>
+    <ForegroundImageSet>
+      <ImageSet BandPass="Visible" BaseDegreesPerTile="3.6408694252170704" BaseTileLevel="0" BottomsUp="False" CenterX="268.2370261969921" CenterY="-29.369014919328396" DataSetType="Sky" ElevationModel="False" FileType=".png" Generic="False" Name="Euclid’s galactic bulge survey" Projection="Tan" QuadTreeMap="" Rotation="-90.00022869633813" Sparse="True" StockSet="False" TileLevels="7" Url="https://data1.wwtassets.org/feeds/euclid/ensci_euclid20260624a/L{1}X{2}Y{3}.png" WidthFactor="2" Xastropix_ids="ensci|euclid20260624a" Xcorepipe_ids="euclid|ensci_euclid20260624a">
+        <Credits>ESA/Euclid/Euclid Consortium/NASA, CFHT, image processing by J.-C. Cuillandre and E. Bertin (CEA Paris-Saclay)</Credits>
+        <CreditsUrl>https://euclid.caltech.edu/image/euclid20260624a-euclid-s-galactic-bulge-survey</CreditsUrl>
+        <ThumbnailUrl>https://data1.wwtassets.org/feeds/euclid/ensci_euclid20260624a/thumb.jpg</ThumbnailUrl>
+      </ImageSet>
+    </ForegroundImageSet>
+  </Place>
   <Place Angle="0" AngularSize="0" Constellation="ORI" DataSetType="Sky" Dec="-8.390119821409646" Magnitude="0" Name="Euclid’s view of dark cloud LDN 1641" Opacity="100" RA="5.716764127014077" Rotation="0" Thumbnail="https://data1.wwtassets.org/feeds/euclid/ensci_euclid20251105a/thumb.jpg" ZoomLevel="8.90871264">
     <Description>This shimmering view of interstellar gas and dust was captured by the European Space Agency’s Euclid space telescope. The nebula is part of a so-called dark cloud, named LDN 1641. It sits at about 1300 light-years from Earth, within a sprawling complex of dusty gas clouds where stars are being formed, in the constellation of Orion.
 
@@ -46,6 +172,19 @@ Image processing by J.-C. Cuillandre, E. Bertin, G. Anselmi</Description>
       </ImageSet>
     </ForegroundImageSet>
   </Place>
+  <Place Angle="0" AngularSize="0" Constellation="FOR" DataSetType="Sky" Dec="-28.07979279499716" Magnitude="0" Name="Euclid Deep Field Fornax – Preview" Opacity="100" RA="3.5289573362018074" Rotation="0" Thumbnail="https://data1.wwtassets.org/feeds/euclid/ensci_euclid20250319k/thumb.jpg" ZoomLevel="49.60580133544043">
+    <Description>This is Euclid’s Deep Field Fornax. After only one observation, the space telescope already spotted 4.5 million galaxies in this field. In the coming years, Euclid will make 52 observations of this field to reach its full depth.
+
+Euclid’s Deep Field Fornax spans 12.1 square degrees and is located in the southern constellation Fornax, the furnace. It encompasses the much smaller Chandra Deep Field South, a 0.11 square degree region of the sky that has been extensively surveyed in the past couple of decades with NASA's Chandra and ESA's XMM-Newton X-ray observatories, as well as the NASA/ESA Hubble Space Telescope and major ground-based telescopes.
+Image processing by J.-C. Cuillandre, E. Bertin, G. Anselmi</Description>
+    <ForegroundImageSet>
+      <ImageSet BandPass="Multi" BaseDegreesPerTile="5.461517892572757" BaseTileLevel="0" BottomsUp="False" CenterX="52.934199566955584" CenterY="-28.079981372292952" DataSetType="Sky" ElevationModel="False" FileType=".png" Generic="False" Name="Euclid Deep Field Fornax – Preview" OffsetX="0.0003333445979353489" Projection="Tan" QuadTreeMap="" Rotation="81.8813" Sparse="True" StockSet="False" TileLevels="6" Url="https://data1.wwtassets.org/feeds/euclid/ensci_euclid20250319k/L{1}X{2}Y{3}.png" WidthFactor="2" Xbands="Visible,IR" Xdominant_band="IR" Xastropix_ids="ensci|euclid20250319k" Xcorepipe_ids="euclid|ensci_euclid20250319k">
+        <Credits>ESA/Euclid/Euclid Consortium/NASA</Credits>
+        <CreditsUrl>https://euclid.caltech.edu/image/euclid20250319k-euclid-deep-field-fornax-preview</CreditsUrl>
+        <ThumbnailUrl>https://data1.wwtassets.org/feeds/euclid/ensci_euclid20250319k/thumb.jpg</ThumbnailUrl>
+      </ImageSet>
+    </ForegroundImageSet>
+  </Place>
   <Place Angle="0" AngularSize="0" Constellation="DRA" DataSetType="Sky" Dec="65.99985852820062" Magnitude="0" Name="Euclid Deep Field North – Preview" Opacity="100" RA="17.953348345445658" Rotation="0" Thumbnail="https://data1.wwtassets.org/feeds/euclid/ensci_euclid20250319g/thumb.jpg" ZoomLevel="65.7992210598179">
     <Description>This is Euclid’s Deep Field North. After only one observation, the space telescope has already spotted more than ten million galaxies in this field. It is also very rich in Milky Way stars, as it is close to the Galactic plane. In the coming years, Euclid will make 32 observations of this field to reach its full depth.
 
@@ -65,16 +204,31 @@ Image processing by J.-C. Cuillandre, E. Bertin, G. Anselmi</Description>
       </ImageSet>
     </ForegroundImageSet>
   </Place>
-  <Place Angle="0" AngularSize="0" Constellation="FOR" DataSetType="Sky" Dec="-28.07979279499716" Magnitude="0" Name="Euclid Deep Field Fornax – Preview" Opacity="100" RA="3.5289573362018074" Rotation="0" Thumbnail="https://data1.wwtassets.org/feeds/euclid/ensci_euclid20250319k/thumb.jpg" ZoomLevel="49.60580133544043">
-    <Description>This is Euclid’s Deep Field Fornax. After only one observation, the space telescope already spotted 4.5 million galaxies in this field. In the coming years, Euclid will make 52 observations of this field to reach its full depth.
+  <Place Angle="0" AngularSize="0" Constellation="HOR" DataSetType="Sky" Dec="-48.31851394012409" Magnitude="0" Name="Euclid Deep Field South, 70x zoom" Opacity="100" RA="4.186056471578162" Rotation="0" Thumbnail="https://data1.wwtassets.org/feeds/euclid/ensci_euclid20250319d/thumb.jpg" ZoomLevel="0.6121778121534659">
+    <Description>This image shows an area of Euclid’s Deep Field South. The area is zoomed in 70 times compared to the large mosaic.
 
-Euclid’s Deep Field Fornax spans 12.1 square degrees and is located in the southern constellation Fornax, the furnace. It encompasses the much smaller Chandra Deep Field South, a 0.11 square degree region of the sky that has been extensively surveyed in the past couple of decades with NASA's Chandra and ESA's XMM-Newton X-ray observatories, as well as the NASA/ESA Hubble Space Telescope and major ground-based telescopes.
+Various huge galaxy clusters are visible in this image, as well as intra-cluster light, and gravitational lenses. The cluster near the center is called J041110.98-481939.3, and is located almost 6 billion light-years away.
+
 Image processing by J.-C. Cuillandre, E. Bertin, G. Anselmi</Description>
     <ForegroundImageSet>
-      <ImageSet BandPass="Multi" BaseDegreesPerTile="5.461517892572757" BaseTileLevel="0" BottomsUp="False" CenterX="52.934199566955584" CenterY="-28.079981372292952" DataSetType="Sky" ElevationModel="False" FileType=".png" Generic="False" Name="Euclid Deep Field Fornax – Preview" OffsetX="0.0003333445979353489" Projection="Tan" QuadTreeMap="" Rotation="81.8813" Sparse="True" StockSet="False" TileLevels="6" Url="https://data1.wwtassets.org/feeds/euclid/ensci_euclid20250319k/L{1}X{2}Y{3}.png" WidthFactor="2" Xbands="Visible,IR" Xdominant_band="IR" Xastropix_ids="ensci|euclid20250319k" Xcorepipe_ids="euclid|ensci_euclid20250319k">
+      <ImageSet BandPass="Multi" BaseDegreesPerTile="0.11381083508444972" BaseTileLevel="0" BottomsUp="False" CenterX="62.79084707367243" CenterY="-48.3185139401241" DataSetType="Sky" ElevationModel="False" FileType=".png" Generic="False" Name="Euclid Deep Field South, 70x zoom" Projection="Tan" QuadTreeMap="" Rotation="100.37265746814111" Sparse="True" StockSet="False" TileLevels="4" Url="https://data1.wwtassets.org/feeds/euclid/ensci_euclid20250319d/L{1}X{2}Y{3}.png" WidthFactor="2" Xbands="Visible,IR" Xdominant_band="IR" Xastropix_ids="ensci|euclid20250319d" Xcorepipe_ids="euclid|ensci_euclid20250319d">
         <Credits>ESA/Euclid/Euclid Consortium/NASA</Credits>
-        <CreditsUrl>https://euclid.caltech.edu/image/euclid20250319k-euclid-deep-field-fornax-preview</CreditsUrl>
-        <ThumbnailUrl>https://data1.wwtassets.org/feeds/euclid/ensci_euclid20250319k/thumb.jpg</ThumbnailUrl>
+        <CreditsUrl>https://euclid.caltech.edu/image/euclid20250319d-euclid-deep-field-south-70x-zoom</CreditsUrl>
+        <ThumbnailUrl>https://data1.wwtassets.org/feeds/euclid/ensci_euclid20250319d/thumb.jpg</ThumbnailUrl>
+      </ImageSet>
+    </ForegroundImageSet>
+  </Place>
+  <Place Angle="0" AngularSize="0" Constellation="HOR" DataSetType="Sky" Dec="-48.3429795598895" Magnitude="0" Name="Euclid Deep Field South, 16x zoom" Opacity="100" RA="4.194398684230432" Rotation="0" Thumbnail="https://data1.wwtassets.org/feeds/euclid/ensci_euclid20250319e/thumb.jpg" ZoomLevel="2.4933975290557955">
+    <Description>This image shows an area of Euclid’s Deep Field South. The area is zoomed in 16 times compared to the large mosaic.
+
+Many galaxies are visible in this field, all with different shapes and colors because they have different ages and distances.
+
+Image processing by J.-C. Cuillandre, E. Bertin, G. Anselmi</Description>
+    <ForegroundImageSet>
+      <ImageSet BandPass="Multi" BaseDegreesPerTile="0.4551228288330008" BaseTileLevel="0" BottomsUp="False" CenterX="62.915980263456476" CenterY="-48.34297955988949" DataSetType="Sky" ElevationModel="False" FileType=".png" Generic="False" Name="Euclid Deep Field South, 16x zoom" Projection="Tan" QuadTreeMap="" Rotation="100.25815139784312" Sparse="True" StockSet="False" TileLevels="6" Url="https://data1.wwtassets.org/feeds/euclid/ensci_euclid20250319e/L{1}X{2}Y{3}.png" WidthFactor="2" Xbands="Visible,IR" Xdominant_band="IR" Xastropix_ids="ensci|euclid20250319e" Xcorepipe_ids="euclid|ensci_euclid20250319e">
+        <Credits>ESA/Euclid/Euclid Consortium/NASA</Credits>
+        <CreditsUrl>https://euclid.caltech.edu/image/euclid20250319e-euclid-deep-field-south-16x-zoom</CreditsUrl>
+        <ThumbnailUrl>https://data1.wwtassets.org/feeds/euclid/ensci_euclid20250319e/thumb.jpg</ThumbnailUrl>
       </ImageSet>
     </ForegroundImageSet>
   </Place>

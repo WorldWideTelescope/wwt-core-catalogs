@@ -39,9 +39,12 @@ RENAMES = {
     "euclid20251105a": "Euclid’s view of dark cloud LDN 1641",
 }
 
-# Everything ENSCI publishes is a VIS + NISP colour composite; an image from
-# one camera only would go here as {image_id: (bandpass, bands)}.
-SINGLE_CAMERA = {}
+# ENSCI's colour images are VIS + NISP composites (Multi: Visible,IR) except
+# those listed here as {image_id: (bandpass, bands)}.
+SINGLE_CAMERA = {
+    # Galactic bulge survey: Euclid VIS luminance, coloured with CFHT MegaCam u/g/r (no NISP).
+    "euclid20260624a": (Bandpass.VISIBLE, "Visible"),
+}
 
 # ENSCI's AVM positions sit 2-4" north-west of DSS2 (and of the WWT team's own
 # placements of the 2023/24 ERO images already in the database). Per-image
@@ -125,8 +128,15 @@ def main():
 
     merged = Folder()
     merged.name = "Euclid"
-    # newest release first; within a release, by id (the full mosaic before its zooms)
+    # newest release first; within a release, widest field first (coarsest pixels, so mosaics
+    # come before their zooms), then by id
+    def pixscale(uid):
+        f = Folder.from_file(os.path.join("processed", uid, "index_rel.wtml"))
+        im = [c for c in f.children if isinstance(c, Place)][0].foreground_image_set
+        return im.base_degrees_per_tile / (256 * 2 ** im.tile_levels)
+
     entries.sort(key=lambda e: e[1])
+    entries.sort(key=lambda e: pixscale(e[2]), reverse=True)
     entries.sort(key=lambda e: e[0], reverse=True)
     for _, _, uid in entries:
         pl = [c for c in Folder.from_file(os.path.join("processed", uid, "index.wtml")).children
