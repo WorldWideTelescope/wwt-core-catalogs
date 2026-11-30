@@ -10325,6 +10325,66 @@ The active galaxy NGC 1275 lies at the center of the cluster of galaxies known a
   </ImageSet>
   <ImageSet
     BandPass="Multi"
+    BaseDegreesPerTile="0.11378614951431991"
+    BaseTileLevel="0"
+    BottomsUp="False"
+    CenterX="62.79087297217705"
+    CenterY="-48.3184314401241"
+    DataSetType="Sky"
+    ElevationModel="False"
+    FileType=".png"
+    Generic="False"
+    Name="Euclid Deep Field South, 70x zoom"
+    Projection="Tan"
+    QuadTreeMap=""
+    Rotation="100.35773746814111"
+    Sparse="True"
+    StockSet="False"
+    TileLevels="4"
+    Url="https://data1.wwtassets.org/feeds/euclid/ensci_euclid20250319d/L{1}X{2}Y{3}.png"
+    WidthFactor="2"
+    Xastropix_ids="ensci|euclid20250319d"
+    Xbands="Visible,IR"
+    Xcorepipe_ids="euclid|ensci_euclid20250319d"
+    Xcxstatus="skip"
+    Xdominant_band="IR"
+  >
+    <Credits>ESA/Euclid/Euclid Consortium/NASA</Credits>
+    <CreditsUrl>https://euclid.caltech.edu/image/euclid20250319d-euclid-deep-field-south-70x-zoom</CreditsUrl>
+    <ThumbnailUrl>https://data1.wwtassets.org/feeds/euclid/ensci_euclid20250319d/thumb.jpg</ThumbnailUrl>
+  </ImageSet>
+  <ImageSet
+    BandPass="Multi"
+    BaseDegreesPerTile="0.4551228288330008"
+    BaseTileLevel="0"
+    BottomsUp="False"
+    CenterX="62.915980263456476"
+    CenterY="-48.34297955988949"
+    DataSetType="Sky"
+    ElevationModel="False"
+    FileType=".png"
+    Generic="False"
+    Name="Euclid Deep Field South, 16x zoom"
+    Projection="Tan"
+    QuadTreeMap=""
+    Rotation="100.25815139784312"
+    Sparse="True"
+    StockSet="False"
+    TileLevels="6"
+    Url="https://data1.wwtassets.org/feeds/euclid/ensci_euclid20250319e/L{1}X{2}Y{3}.png"
+    WidthFactor="2"
+    Xastropix_ids="ensci|euclid20250319e"
+    Xbands="Visible,IR"
+    Xcorepipe_ids="euclid|ensci_euclid20250319e"
+    Xcxstatus="skip"
+    Xdominant_band="IR"
+  >
+    <Credits>ESA/Euclid/Euclid Consortium/NASA</Credits>
+    <CreditsUrl>https://euclid.caltech.edu/image/euclid20250319e-euclid-deep-field-south-16x-zoom</CreditsUrl>
+    <ThumbnailUrl>https://data1.wwtassets.org/feeds/euclid/ensci_euclid20250319e/thumb.jpg</ThumbnailUrl>
+  </ImageSet>
+  <ImageSet
+    BandPass="Multi"
     BaseDegreesPerTile="10.9235196084224"
     BaseTileLevel="0"
     BottomsUp="False"
@@ -10512,6 +10572,219 @@ The active galaxy NGC 1275 lies at the center of the cluster of galaxies known a
     <Credits>ESA/Euclid/Euclid Consortium/NASA</Credits>
     <CreditsUrl>https://euclid.caltech.edu/image/euclid20251105a-euclid-peers-through-a-dark-cloud-s-dusty-veil</CreditsUrl>
     <ThumbnailUrl>https://data1.wwtassets.org/feeds/euclid/ensci_euclid20251105a/thumb.jpg</ThumbnailUrl>
+  </ImageSet>
+  <ImageSet
+    BandPass="Multi"
+    BaseDegreesPerTile="45.51152121841728"
+    BaseTileLevel="0"
+    BottomsUp="False"
+    CenterX="178.0428262419132"
+    CenterY="71.60431900957795"
+    DataSetType="Sky"
+    ElevationModel="False"
+    FileType=".png"
+    Generic="False"
+    Name="Mosaic of Euclid observations in the northern sky (DR1-Foundation)"
+    OffsetX="0.0026607966718366115"
+    OffsetY="-0.00125081227527412"
+    Projection="Tan"
+    QuadTreeMap=""
+    Rotation="161.3057622766299"
+    Sparse="True"
+    StockSet="False"
+    TileLevels="6"
+    Url="https://data1.wwtassets.org/feeds/euclid/ensci_euclid20261112c/L{1}X{2}Y{3}.png"
+    WidthFactor="2"
+    Xastropix_ids="ensci|euclid20261112c"
+    Xbands="Visible,IR"
+    Xcorepipe_ids="euclid|ensci_euclid20261112c"
+    Xcxstatus="skip"
+    Xdominant_band="IR"
+  >
+    <Credits>ESA/Euclid/Euclid Consortium/NASA, image processing by J.-C. Cuillandre and E. Bertin, CC BY-SA 3.0 IGO</Credits>
+    <CreditsUrl>https://euclid.caltech.edu/image/euclid20261112c-mosaic-of-euclid-observations-in-the-northern-sky-dr1-foundation</CreditsUrl>
+    <ThumbnailUrl>https://data1.wwtassets.org/feeds/euclid/ensci_euclid20261112c/thumb.jpg</ThumbnailUrl>
+  </ImageSet>
+  <ImageSet
+    BandPass="Multi"
+    BaseDegreesPerTile="1.3653447292688072"
+    BaseTileLevel="0"
+    BottomsUp="False"
+    CenterX="149.70009426807144"
+    CenterY="69.00002659148463"
+    DataSetType="Sky"
+    ElevationModel="False"
+    FileType=".png"
+    Generic="False"
+    Name="Euclid views the core of the Messier 81 galaxy group"
+    Projection="Tan"
+    QuadTreeMap=""
+    Rotation="2.2398647696705678e-05"
+    Sparse="True"
+    StockSet="False"
+    TileLevels="6"
+    Url="https://data1.wwtassets.org/feeds/euclid/ensci_euclid20261112d/L{1}X{2}Y{3}.png"
+    WidthFactor="2"
+    Xastropix_ids="ensci|euclid20261112d"
+    Xbands="Visible,IR"
+    Xcorepipe_ids="euclid|ensci_euclid20261112d"
+    Xcxstatus="skip"
+    Xdominant_band="IR"
+  >
+    <Credits>ESA/Euclid/Euclid Consortium/NASA, image processing by J.-C. Cuillandre and E. Bertin, CC BY-SA 3.0 IGO</Credits>
+    <CreditsUrl>https://euclid.caltech.edu/image/euclid20261112d-euclid-views-the-core-of-the-messier-81-galaxy-group</CreditsUrl>
+    <ThumbnailUrl>https://data1.wwtassets.org/feeds/euclid/ensci_euclid20261112d/thumb.jpg</ThumbnailUrl>
+  </ImageSet>
+  <ImageSet
+    BandPass="Multi"
+    BaseDegreesPerTile="0.45511242794099366"
+    BaseTileLevel="0"
+    BottomsUp="False"
+    CenterX="149.2799610108701"
+    CenterY="69.0099804378483"
+    DataSetType="Sky"
+    ElevationModel="False"
+    FileType=".png"
+    Generic="False"
+    Name="The hazy disc of Messier 81, spied by Euclid"
+    Projection="Tan"
+    QuadTreeMap=""
+    Rotation="0.7492070628109515"
+    Sparse="True"
+    StockSet="False"
+    TileLevels="6"
+    Url="https://data1.wwtassets.org/feeds/euclid/ensci_euclid20261112e/L{1}X{2}Y{3}.png"
+    WidthFactor="2"
+    Xastropix_ids="ensci|euclid20261112e"
+    Xbands="Visible,IR"
+    Xcorepipe_ids="euclid|ensci_euclid20261112e"
+    Xcxstatus="skip"
+    Xdominant_band="IR"
+  >
+    <Credits>ESA/Euclid/Euclid Consortium/NASA, image processing by J.-C. Cuillandre and E. Bertin, CC BY-SA 3.0 IGO</Credits>
+    <CreditsUrl>https://euclid.caltech.edu/image/euclid20261112e-the-hazy-disc-of-messier-81-spied-by-euclid</CreditsUrl>
+    <ThumbnailUrl>https://data1.wwtassets.org/feeds/euclid/ensci_euclid20261112e/thumb.jpg</ThumbnailUrl>
+  </ImageSet>
+  <ImageSet
+    BandPass="Multi"
+    BaseDegreesPerTile="22.75620534961115"
+    BaseTileLevel="0"
+    BottomsUp="False"
+    CenterX="50.07010102164089"
+    CenterY="-46.29969781084949"
+    DataSetType="Sky"
+    ElevationModel="False"
+    FileType=".png"
+    Generic="False"
+    Name="Euclid view of the Horologium Supercluster"
+    Projection="Tan"
+    QuadTreeMap=""
+    Rotation="0.08684274796883672"
+    Sparse="True"
+    StockSet="False"
+    TileLevels="6"
+    Url="https://data1.wwtassets.org/feeds/euclid/ensci_euclid20261112f/L{1}X{2}Y{3}.png"
+    WidthFactor="2"
+    Xastropix_ids="ensci|euclid20261112f"
+    Xbands="Visible,IR"
+    Xcorepipe_ids="euclid|ensci_euclid20261112f"
+    Xcxstatus="skip"
+    Xdominant_band="IR"
+  >
+    <Credits>ESA/Euclid/Euclid Consortium/NASA, image processing by J.-C. Cuillandre and E. Bertin, CC BY-SA 3.0 IGO</Credits>
+    <CreditsUrl>https://euclid.caltech.edu/image/euclid20261112f-euclid-view-of-the-horologium-supercluster</CreditsUrl>
+    <ThumbnailUrl>https://data1.wwtassets.org/feeds/euclid/ensci_euclid20261112f/thumb.jpg</ThumbnailUrl>
+  </ImageSet>
+  <ImageSet
+    BandPass="Multi"
+    BaseDegreesPerTile="5.426457707400658"
+    BaseTileLevel="0"
+    BottomsUp="False"
+    CenterX="49.242773663945904"
+    CenterY="-41.14889821555738"
+    DataSetType="Sky"
+    ElevationModel="False"
+    FileType=".png"
+    Generic="False"
+    Name="The ring galaxy NGC 1291, as seen by Euclid"
+    OffsetY="-0.00016560234702760798"
+    Projection="Tan"
+    QuadTreeMap=""
+    Rotation="0.5691936143175685"
+    Sparse="True"
+    StockSet="False"
+    TileLevels="6"
+    Url="https://data1.wwtassets.org/feeds/euclid/ensci_euclid20261112g/L{1}X{2}Y{3}.png"
+    WidthFactor="2"
+    Xastropix_ids="ensci|euclid20261112g"
+    Xbands="Visible,IR"
+    Xcorepipe_ids="euclid|ensci_euclid20261112g"
+    Xcxstatus="skip"
+    Xdominant_band="IR"
+  >
+    <Credits>ESA/Euclid/Euclid Consortium/NASA, image processing by J.-C. Cuillandre and E. Bertin, CC BY-SA 3.0 IGO</Credits>
+    <CreditsUrl>https://euclid.caltech.edu/image/euclid20261112g-the-ring-galaxy-ngc-1291-as-seen-by-euclid</CreditsUrl>
+    <ThumbnailUrl>https://data1.wwtassets.org/feeds/euclid/ensci_euclid20261112g/thumb.jpg</ThumbnailUrl>
+  </ImageSet>
+  <ImageSet
+    BandPass="Multi"
+    BaseDegreesPerTile="0.4551569370169087"
+    BaseTileLevel="0"
+    BottomsUp="False"
+    CenterX="49.32697928782257"
+    CenterY="-41.10802909955319"
+    DataSetType="Sky"
+    ElevationModel="False"
+    FileType=".png"
+    Generic="False"
+    Name="Euclid’s close-up view of NGC 1291"
+    Projection="Tan"
+    QuadTreeMap=""
+    Rotation="-0.09500918572425673"
+    Sparse="True"
+    StockSet="False"
+    TileLevels="6"
+    Url="https://data1.wwtassets.org/feeds/euclid/ensci_euclid20261112h/L{1}X{2}Y{3}.png"
+    WidthFactor="2"
+    Xastropix_ids="ensci|euclid20261112h"
+    Xbands="Visible,IR"
+    Xcorepipe_ids="euclid|ensci_euclid20261112h"
+    Xcxstatus="skip"
+    Xdominant_band="IR"
+  >
+    <Credits>ESA/Euclid/Euclid Consortium/NASA, image processing by J.-C. Cuillandre and E. Bertin, CC BY-SA 3.0 IGO</Credits>
+    <CreditsUrl>https://euclid.caltech.edu/image/euclid20261112h-euclid-s-close-up-view-of-ngc-1291</CreditsUrl>
+    <ThumbnailUrl>https://data1.wwtassets.org/feeds/euclid/ensci_euclid20261112h/thumb.jpg</ThumbnailUrl>
+  </ImageSet>
+  <ImageSet
+    BandPass="Multi"
+    BaseDegreesPerTile="0.22760344786822742"
+    BaseTileLevel="0"
+    BottomsUp="False"
+    CenterX="52.72398150024465"
+    CenterY="-52.46999468603505"
+    DataSetType="Sky"
+    ElevationModel="False"
+    FileType=".png"
+    Generic="False"
+    Name="Euclid’s view of rich galaxy cluster Abell 3128"
+    Projection="Tan"
+    QuadTreeMap=""
+    Rotation="-90.12389174479212"
+    Sparse="True"
+    StockSet="False"
+    TileLevels="5"
+    Url="https://data1.wwtassets.org/feeds/euclid/ensci_euclid20261112i/L{1}X{2}Y{3}.png"
+    WidthFactor="2"
+    Xastropix_ids="ensci|euclid20261112i"
+    Xbands="Visible,IR"
+    Xcorepipe_ids="euclid|ensci_euclid20261112i"
+    Xcxstatus="skip"
+    Xdominant_band="IR"
+  >
+    <Credits>ESA/Euclid/Euclid Consortium/NASA, image processing by J.-C. Cuillandre and E. Bertin, CC BY-SA 3.0 IGO</Credits>
+    <CreditsUrl>https://euclid.caltech.edu/image/euclid20261112i-euclid-s-view-of-rich-galaxy-cluster-abell-3128</CreditsUrl>
+    <ThumbnailUrl>https://data1.wwtassets.org/feeds/euclid/ensci_euclid20261112i/thumb.jpg</ThumbnailUrl>
   </ImageSet>
   <ImageSet
     BandPass="Multi"

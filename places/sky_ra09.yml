@@ -1980,6 +1980,73 @@ ra_hr: 9.657754870981885
 thumbnail: https://data1.wwtassets.org/feeds/chandra/2025-g181/thumb.jpg
 zoom_level: 2.7522731406791707
 ---
+_uuid: 0263b088-0062-41e2-828a-32aabbb41fc1
+classification: ''
+constellation: UMA
+cxstatus: skip
+data_set_type: Sky
+dec_deg: 69.00002659148463
+description: 'On 12 November 2026, ESA’s Euclid space telescope released its first
+  major batch of data: DR1-Foundation.
+
+
+  As part of this very large data release, Euclid observed the beautiful core of the
+  Messier 81 galaxy group, part of which is shown here. The group’s largest galaxy,
+  Messier 81, lies to the right, with the smaller NGC 3077 to the left, and other
+  smaller members scattered across the frame. Wispy blue-hued cloud can also be seen
+  – these filaments of foreground cloud are known as ‘galactic cirrus’, and are part
+  of our own home galaxy.
+
+
+  Messier 81 is a ‘grand design’ spiral galaxy, meaning that it has a bright centre
+  and well-defined spiral arms rich in gas and dust. Its immense gravity influences
+  the galaxies near to it, including NGC 3077. It triggers bursts of active star formation
+  within these galactic neighbours and alters their shape over time. The Messier 81
+  galaxy group lies around 12 million light-years away from us.
+
+
+  This image covers an area of sky around five times as big as the full Moon (around
+  1 deg2), and took Euclid just over an hour to capture.'
+foreground_image_set_url: https://data1.wwtassets.org/feeds/euclid/ensci_euclid20261112d/L{1}X{2}Y{3}.png
+name: Euclid views the core of the Messier 81 galaxy group
+ra_hr: 9.980006284538096
+thumbnail: https://data1.wwtassets.org/feeds/euclid/ensci_euclid20261112d/thumb.jpg
+zoom_level: 7.650063851738067
+---
+_uuid: 54ee08eb-9e9c-48e7-990d-d284d786d6c8
+classification: ''
+constellation: UMA
+cxstatus: skip
+data_set_type: Sky
+dec_deg: 69.0099804378483
+description: 'On 12 November 2026, ESA’s Euclid space telescope released its first
+  major batch of data: DR1-Foundation. As part of this very large data release, Euclid
+  observed the core of the Messier 81 galaxy group, part of which is shown here.
+
+
+  This image demonstrates Euclid’s full resolution, revealing the sheer amount of
+  detail the mission is capturing about our skies.
+
+
+  The haze dominating the right side of the frame is the star-filled disc of Messier
+  81, the largest galaxy in the group. It shows how Euclid clearly captured individual
+  stars within this disc.
+
+
+  Many background galaxies are visible across this image, including red-hued galaxies
+  lying far from us and distant spirals with blue swirling arms. The loose collection
+  of blue stars seen just left of centre is a dwarf irregular galaxy known as Holmberg
+  IX. Gravitational interactions between Messier 81 and Messier 82 may have sparked
+  star formation in this galaxy.
+
+
+  The Messier 81 galaxy group lies around 12 million light-years away from us.'
+foreground_image_set_url: https://data1.wwtassets.org/feeds/euclid/ensci_euclid20261112e/L{1}X{2}Y{3}.png
+name: The hazy disc of Messier 81, spied by Euclid
+ra_hr: 9.951997400724673
+thumbnail: https://data1.wwtassets.org/feeds/euclid/ensci_euclid20261112e/thumb.jpg
+zoom_level: 1.5878045941802705
+---
 _uuid: 2d7416d2-c497-4a60-8695-ad7fbcdb9191
 classification: ''
 constellation: LEO

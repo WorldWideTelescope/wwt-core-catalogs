@@ -75133,6 +75133,34 @@ Gemini Observatory</Credits>
   </ImageSet>
   <ImageSet
     BandPass="Visible"
+    BaseDegreesPerTile="3.6408694252170704"
+    BaseTileLevel="0"
+    BottomsUp="False"
+    CenterX="268.2370261969921"
+    CenterY="-29.369014919328396"
+    DataSetType="Sky"
+    ElevationModel="False"
+    FileType=".png"
+    Generic="False"
+    Name="Euclid’s galactic bulge survey"
+    Projection="Tan"
+    QuadTreeMap=""
+    Rotation="-90.00022869633813"
+    Sparse="True"
+    StockSet="False"
+    TileLevels="7"
+    Url="https://data1.wwtassets.org/feeds/euclid/ensci_euclid20260624a/L{1}X{2}Y{3}.png"
+    WidthFactor="2"
+    Xastropix_ids="ensci|euclid20260624a"
+    Xcorepipe_ids="euclid|ensci_euclid20260624a"
+    Xcxstatus="skip"
+  >
+    <Credits>ESA/Euclid/Euclid Consortium/NASA, CFHT, image processing by J.-C. Cuillandre and E. Bertin (CEA Paris-Saclay)</Credits>
+    <CreditsUrl>https://euclid.caltech.edu/image/euclid20260624a-euclid-s-galactic-bulge-survey</CreditsUrl>
+    <ThumbnailUrl>https://data1.wwtassets.org/feeds/euclid/ensci_euclid20260624a/thumb.jpg</ThumbnailUrl>
+  </ImageSet>
+  <ImageSet
+    BandPass="Visible"
     BaseDegreesPerTile="0.1138748193906688"
     BaseTileLevel="0"
     BottomsUp="False"

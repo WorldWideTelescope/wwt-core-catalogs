@@ -1554,6 +1554,49 @@ ra_hr: 4.2676228704371635
 thumbnail: https://data1.wwtassets.org/feeds/euclid/ensci_euclid20240523b/thumb.jpg
 zoom_level: 6.969202632
 ---
+_uuid: 128fd2a2-965d-4169-897b-ef97bc5127fb
+classification: ''
+constellation: HOR
+cxstatus: skip
+data_set_type: Sky
+dec_deg: -48.318431440124094
+description: 'This image shows an area of Euclid’s Deep Field South. The area is zoomed
+  in 70 times compared to the large mosaic.
+
+
+  Various huge galaxy clusters are visible in this image, as well as intra-cluster
+  light, and gravitational lenses. The cluster near the center is called J041110.98-481939.3,
+  and is located almost 6 billion light-years away.
+
+
+  Image processing by J.-C. Cuillandre, E. Bertin, G. Anselmi'
+foreground_image_set_url: https://data1.wwtassets.org/feeds/euclid/ensci_euclid20250319d/L{1}X{2}Y{3}.png
+name: Euclid Deep Field South, 70x zoom
+ra_hr: 4.186058198145137
+thumbnail: https://data1.wwtassets.org/feeds/euclid/ensci_euclid20250319d/thumb.jpg
+zoom_level: 0.6121778121534659
+---
+_uuid: f38ba1d0-483b-4eb2-9661-ebbf8532efed
+classification: ''
+constellation: HOR
+cxstatus: skip
+data_set_type: Sky
+dec_deg: -48.3429795598895
+description: 'This image shows an area of Euclid’s Deep Field South. The area is zoomed
+  in 16 times compared to the large mosaic.
+
+
+  Many galaxies are visible in this field, all with different shapes and colors because
+  they have different ages and distances.
+
+
+  Image processing by J.-C. Cuillandre, E. Bertin, G. Anselmi'
+foreground_image_set_url: https://data1.wwtassets.org/feeds/euclid/ensci_euclid20250319e/L{1}X{2}Y{3}.png
+name: Euclid Deep Field South, 16x zoom
+ra_hr: 4.194398684230432
+thumbnail: https://data1.wwtassets.org/feeds/euclid/ensci_euclid20250319e/thumb.jpg
+zoom_level: 2.4933975290557955
+---
 _uuid: d42b9555-3430-4afb-bb25-052bddda5b4e
 classification: ''
 constellation: HOR

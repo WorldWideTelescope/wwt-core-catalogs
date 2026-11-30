@@ -3118,6 +3118,134 @@ ra_hr: 3.528975449667496
 thumbnail: https://data1.wwtassets.org/feeds/euclid/ensci_euclid20250319k/thumb.jpg
 zoom_level: 49.60580133544043
 ---
+_uuid: d97511fb-5d71-4cb2-aeaf-25ca2e65fae5
+classification: ''
+constellation: HOR
+cxstatus: skip
+data_set_type: Sky
+dec_deg: -46.299697810849494
+description: 'On 12 November 2026, ESA’s Euclid space telescope released its first
+  major batch of data: DR1-Foundation. As part of this very large data release, Euclid
+  observed this huge and fascinating patch of southern sky. The image comprises a
+  total of 370 observations gathered over 18 days in autumn 2024 and spring 2025,
+  and covers a sky area of 148 deg2 (around 740 times the size of the full Moon).
+
+
+  This patch of sky contains the Horologium supercluster of galaxies, which lies around
+  800 million light-years away from us and is made up of more than 30 smaller galaxy
+  clusters. Countless galaxies can be seen in this Euclid image, along with other
+  star clusters and galaxies lying nearer to us in the foreground, and incredibly
+  distant objects from the early Universe in the background (as far as 10 billion
+  light-years away).
+
+
+  Two prominent bright galaxies can be seen to the top of the frame; these are the
+  ring galaxy NGC 1291 (below) and the lenticular galaxy NGC 1316 (above), which also
+  displays beautiful streams of stars (a result of interactions with several nearby
+  galactic companions).
+
+
+  [Technical details: This colour image was obtained by combining VIS data and NISP
+  photometry in Y, J, and H bands. VIS and NISP enable observing astronomical sources
+  in four different wavelength ranges. Aesthetics choices led to a combination of
+  these four bands to be cast onto the traditional Red-Green-Blue colour channels
+  used to represent images on our digital screens (RGB). The blue, green, red channels
+  capture the Universe seen by Euclid around the wavelength 0.7, 1.1, 1.3, and 1.7
+  micron respectively. In the image, the stars have six prominent spikes due to how
+  light interacts with the optical system of the telescope in the process of diffraction.
+  The empty regions within the mosaic were intentionally avoided during the survey
+  due to the presence of very bright stars, which would ‘blind’ Euclid’s sensitive
+  instrumentation. The tilted rectangles in the picture mark regions heavily hit by
+  X-rays and therefore masked out during processing.]'
+foreground_image_set_url: https://data1.wwtassets.org/feeds/euclid/ensci_euclid20261112f/L{1}X{2}Y{3}.png
+name: Euclid view of the Horologium Supercluster
+ra_hr: 3.338006734776059
+thumbnail: https://data1.wwtassets.org/feeds/euclid/ensci_euclid20261112f/thumb.jpg
+zoom_level: 200.60572821380842
+---
+_uuid: 06b4d23e-7828-4160-9f92-1b0b0bb86eb4
+classification: ''
+constellation: ERI
+cxstatus: skip
+data_set_type: Sky
+dec_deg: -41.14889821555738
+description: 'On 12 November 2026, ESA’s Euclid space telescope released its first
+  major batch of data: DR1-Foundation. As part of this very large data release Euclid
+  observed NGC 1291, a striking ring galaxy lying around 33 million light-years away
+  from us.
+
+
+  This image took Euclid about 1.5 days to acquire and covers a sky area of 14 deg2
+  (70 times the size of the full Moon). It captures not only NGC 1291 but a few companions,
+  including the galaxy cluster Abell 3122 (centre-left) and a blue spiral galaxy named
+  MCG-07-07-007 (right).'
+foreground_image_set_url: https://data1.wwtassets.org/feeds/euclid/ensci_euclid20261112g/L{1}X{2}Y{3}.png
+name: The ring galaxy NGC 1291, as seen by Euclid
+ra_hr: 3.282851577596394
+thumbnail: https://data1.wwtassets.org/feeds/euclid/ensci_euclid20261112g/thumb.jpg
+zoom_level: 29.941765474796064
+---
+_uuid: 6094f5ca-93c6-4a19-a255-05a7a78c7ab0
+classification: ''
+constellation: ERI
+cxstatus: skip
+data_set_type: Sky
+dec_deg: -41.10802909955319
+description: 'On 12 November 2026, ESA’s Euclid space telescope released its first
+  major batch of data: DR1-Foundation. As part of this very large data release Euclid
+  observed NGC 1291, a striking ring galaxy lying around 33 million light-years away
+  from us.
+
+
+  This image took Euclid about 70 minutes to acquire and covers a sky area of 0.11
+  deg2 (around half the size of the full Moon).
+
+
+  It shows Euclid’s powers at maximum resolution; the ethereal disc and centre of
+  NGC 1291 are captured in great detail, set against a backdrop of far more distant
+  galaxies (the most distant of which show up in red). Stars are still actively forming
+  within NGC 1291, and can be seen as small blue-hued dots.'
+foreground_image_set_url: https://data1.wwtassets.org/feeds/euclid/ensci_euclid20261112h/L{1}X{2}Y{3}.png
+name: Euclid’s close-up view of NGC 1291
+ra_hr: 3.288465285854838
+thumbnail: https://data1.wwtassets.org/feeds/euclid/ensci_euclid20261112h/thumb.jpg
+zoom_level: 2.5349552232204164
+---
+_uuid: 332f16cb-61e9-40b4-8ca7-e8870c527f72
+classification: ''
+constellation: HOR
+cxstatus: skip
+data_set_type: Sky
+dec_deg: -52.46999468603505
+description: 'On 12 November 2026, ESA’s Euclid space telescope released its first
+  major batch of data: DR1-Foundation. As part of this very large data release Euclid
+  observed Abell 3128, a cluster of hundreds of galaxies lying around 800 million
+  light-years away from us. Abell 3128 is one of the richest members of the Horologium
+  supercluster of galaxies, which is itself made up of more than 30 smaller galaxy
+  clusters.
+
+
+  Abell 3128 is home to a great many galactic residents, as captured here, including
+  whirling spirals and fuzzy ellipticals. A wonderful celestial object can be seen
+  directly at the image’s centre: a strong gravitational lens, where the light travelling
+  to us from a more distant galaxy has been warped by a massive object in the foreground,
+  creating beautiful blue arcs and stretched-out shapes on the sky.
+
+
+  This frame shows a fraction of not only Abell 3128 but another galaxy cluster named
+  ACT-CL J0330-5227; while in reality the two clusters are separated by a huge distance
+  of around 5 billion light-years, they overlap here in our line of sight.
+
+
+  The image took Euclid about 70 minutes to acquire and covers a sky area of 0.12
+  deg2 (just over half the size of the full Moon). It shows Euclid’s powers at maximum
+  resolution.'
+foreground_image_set_url: https://data1.wwtassets.org/feeds/euclid/ensci_euclid20261112i/L{1}X{2}Y{3}.png
+name: Euclid’s view of rich galaxy cluster Abell 3128
+ra_hr: 3.51493210001631
+thumbnail: https://data1.wwtassets.org/feeds/euclid/ensci_euclid20261112i/thumb.jpg
+zoom_level: 0.8603810413604702
+---
 _uuid: 5de77c2d-ecaa-4530-9ee4-1201ecd46353
 classification: ''
 constellation: FOR
