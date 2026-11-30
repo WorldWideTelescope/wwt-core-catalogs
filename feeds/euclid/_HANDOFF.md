@@ -46,9 +46,22 @@ The Q1 mosaics also had pixel-scale errors (EDFN +0.0975%: 11" at the corners; E
 -0.032%) and tiny rotations, fitted on a 3x3 grid of crops; after correction they match DSS2 to
 0.8" / 0.2" / 1.2" rms. LDN 1641 is low confidence (dark cloud, few stars). The 32° Oct 2024 mosaic
 (10"/px) is left as published.
-Caveat found in batch 2: DSS2 is only good to ~1–2". Gaia DR3 put the corrected EDFS frame 2.4" off
-near the EDFS zooms, and Abell 2764 within 0.6"/0.08°. Re-solving batch 1 against Gaia (starsolve.py
---init, minutes per image) would tighten these; not done.
+**Superseded 2026-11-29 by a Gaia DR3 re-check of all 16** (the entries in `astrometry.json` now hold
+the Gaia-derived values; the DSS2-era numbers above are history). The DSS2 checker (check_hips.py /
+old solve.py `measure`) phase-correlated two images masked to the same footprint, which biased it
+toward zero shift; corrections were therefore incomplete. Found and fixed:
+- 11 solved directly with Gaia (0.10–0.93" rms, 60–424 stars): the four May 2024 EROs, Oct 2024 b/c/d,
+  EDFS/EDFN/EDFF and Cat's Eye. They had been 0.2–1.9" off at the centre and up to 7.3" (EDFN) at the
+  corners.
+- 20241015a (32° mosaic): global TAN fit to 539 Gaia stars, 1.4 px rms (2.5 px at the ends). It was
+  24" off at the centre and 344" (34 px) at the corners: ENSCI's scale was 0.25% too large.
+- Too few Gaia stars, registered instead to Gaia-corrected neighbours with the fixed matcher
+  (template matching against an unmasked, larger reference; sign checked with a planted 5" shift):
+  20241015e -> d, 20241015f -> e (shift only), 20251002a NGC 6505 -> EDFN (shift only),
+  20250319d (batch 2) -> the Gaia-solved 20250319e.
+- 20251105a LDN 1641 unchanged (dark cloud: Gaia 39 stars at 5" rms, DSS2 crops diverge). Low confidence.
+- Batch-2 solutions that used only correlation were re-tested with the fixed matcher: Abell 3128
+  unchanged (and recovers a planted 2" offset exactly), M81 disc unchanged (global shift 0.1").
 
 ## Batch 2 (2026-11-29): images with no published WCS
 Solutions are in `astrometry.json` `wcs_solved` (and in the git-ignored candidate JSONs used for tiling).
@@ -83,7 +96,9 @@ ESA's 4.8 deg² suggests 0.32 (that's the data area, not the frame).
 - Scripts (side-session notes folder `euclid-scripts/`): `starsolve.py` (Gaia star matching),
   `search.py` (FFT scale/rotation/position search vs a HiPS, `--hp` high-pass), `solve.py`
   (correlation refinement), `projfit.py` (projection/distortion diagnosis), `resample_tan.py`,
-  `stage_solution.py` (writes a solution into a candidate JSON and checks corepipe's round trip).
+  `stage_solution.py` (writes a solution into a candidate JSON and checks corepipe's round trip),
+  `recheck.py` / `apply_gaia.py` (Gaia re-check of a delivered WTML and the matching correction).
+  Don't trust `check_hips.py`'s shifts (zero-biased, see above); `solve.py`'s `measure` is fixed.
 
 ## Build
 `cd feeds/euclid && python build_euclid.py --out euclid.wtml <ids>` writes
