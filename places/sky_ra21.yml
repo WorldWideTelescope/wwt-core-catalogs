@@ -1191,7 +1191,7 @@ classification: ''
 constellation: PEG
 cxstatus: skip
 data_set_type: Sky
-dec_deg: 17.68721523440807
+dec_deg: 17.687378567741405
 description: 'More than 50,000 galaxies are visible in this image of Abell 2390, a
   galaxy cluster 2.7 billion light-years away from Earth. Near the center of the image,
   some of the galaxies appear smudged and curved, an effect called strong gravitational
@@ -1252,7 +1252,7 @@ description: 'More than 50,000 galaxies are visible in this image of Abell 2390,
   during data analysis, they do not cause any problem for the science goals.'
 foreground_image_set_url: https://data1.wwtassets.org/feeds/euclid/ensci_euclid20240523d/L{1}X{2}Y{3}.png
 name: Euclid’s view of galaxy cluster Abell 2390
-ra_hr: 21.893922499431888
+ra_hr: 21.893932276449778
 thumbnail: https://data1.wwtassets.org/feeds/euclid/ensci_euclid20240523d/thumb.jpg
 zoom_level: 6.969202632
 ---

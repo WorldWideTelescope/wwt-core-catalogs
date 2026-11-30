@@ -3482,7 +3482,7 @@ classification: ''
 constellation: DRA
 cxstatus: skip
 data_set_type: Sky
-dec_deg: 65.99985852820062
+dec_deg: 65.99959297264506
 description: 'This is Euclid’s Deep Field North. After only one observation, the space
   telescope has already spotted more than ten million galaxies in this field. It is
   also very rich in Milky Way stars, as it is close to the Galactic plane. In the
@@ -3515,7 +3515,7 @@ description: 'This is Euclid’s Deep Field North. After only one observation, t
   Image processing by J.-C. Cuillandre, E. Bertin, G. Anselmi'
 foreground_image_set_url: https://data1.wwtassets.org/feeds/euclid/ensci_euclid20250319g/L{1}X{2}Y{3}.png
 name: Euclid Deep Field North – Preview
-ra_hr: 17.953348345445658
+ra_hr: 17.95342360755577
 thumbnail: https://data1.wwtassets.org/feeds/euclid/ensci_euclid20250319g/thumb.jpg
 zoom_level: 65.7992210598179
 ---
@@ -3524,7 +3524,7 @@ classification: ''
 constellation: DRA
 cxstatus: skip
 data_set_type: Sky
-dec_deg: 66.6326638694858
+dec_deg: 66.63269553615245
 description: 'This is a zoom-in of Euclid’s Deep Field North, showing the Cat’s Eye
   Nebula in the center of the image, around 3000 light-years away. Also known as NGC
   6543, this nebula is a visual ‘fossil record’ of the dynamics and late evolution
@@ -3533,7 +3533,7 @@ description: 'This is a zoom-in of Euclid’s Deep Field North, showing the Cat�
   Image processing by J.-C. Cuillandre, E. Bertin, G. Anselmi'
 foreground_image_set_url: https://data1.wwtassets.org/feeds/euclid/ensci_euclid20250319l/L{1}X{2}Y{3}.png
 name: Euclid’s view of the Cat’s Eye Nebula
-ra_hr: 17.976335571686377
+ra_hr: 17.976344956693687
 thumbnail: https://data1.wwtassets.org/feeds/euclid/ensci_euclid20250319l/thumb.jpg
 zoom_level: 4.309676707363904
 ---
@@ -3542,7 +3542,7 @@ classification: ''
 constellation: DRA
 cxstatus: skip
 data_set_type: Sky
-dec_deg: 65.53068962338794
+dec_deg: 65.53033934561016
 description: 'The ring of light surrounding the centre of the galaxy NGC 6505, captured
   by ESA’s Euclid telescope, is a stunning example of an Einstein ring. NGC 6505 is
   acting as a gravitational lens, bending light from a galaxy far behind it. The almost
@@ -3558,7 +3558,7 @@ description: 'The ring of light surrounding the centre of the galaxy NGC 6505, c
   Image processing by J.-C. Cuillandre, G. Anselmi, T. Li'
 foreground_image_set_url: https://data1.wwtassets.org/feeds/euclid/ensci_euclid20251002a/L{1}X{2}Y{3}.png
 name: Euclid image of a bright Einstein ring around galaxy NGC 6505
-ra_hr: 17.852104226682872
+ra_hr: 17.852161276228767
 thumbnail: https://data1.wwtassets.org/feeds/euclid/ensci_euclid20251002a/thumb.jpg
 zoom_level: 0.6957064224
 ---

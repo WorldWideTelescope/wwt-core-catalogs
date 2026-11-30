@@ -3099,7 +3099,7 @@ classification: ''
 constellation: FOR
 cxstatus: skip
 data_set_type: Sky
-dec_deg: -28.07979279499716
+dec_deg: -28.080041128330496
 description: 'This is Euclid’s Deep Field Fornax. After only one observation, the
   space telescope already spotted 4.5 million galaxies in this field. In the coming
   years, Euclid will make 52 observations of this field to reach its full depth.
@@ -3114,7 +3114,7 @@ description: 'This is Euclid’s Deep Field Fornax. After only one observation, 
   Image processing by J.-C. Cuillandre, E. Bertin, G. Anselmi'
 foreground_image_set_url: https://data1.wwtassets.org/feeds/euclid/ensci_euclid20250319k/L{1}X{2}Y{3}.png
 name: Euclid Deep Field Fornax – Preview
-ra_hr: 3.5289573362018074
+ra_hr: 3.528975449667496
 thumbnail: https://data1.wwtassets.org/feeds/euclid/ensci_euclid20250319k/thumb.jpg
 zoom_level: 49.60580133544043
 ---

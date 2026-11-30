@@ -1514,7 +1514,7 @@ classification: ''
 constellation: COL
 cxstatus: skip
 data_set_type: Sky
-dec_deg: -39.79232163887707
+dec_deg: -39.78914580554374
 description: 'This mosaic made by ESA’s Euclid space telescopes contains 260 observations
   collected between 25 March and 8 April 2024. This is 1% of the wide survey that
   Euclid will capture during six years. In just two weeks, Euclid covered 132 square
@@ -1542,7 +1542,7 @@ description: 'This mosaic made by ESA’s Euclid space telescopes contains 260 o
   Image processing by J.-C. Cuillandre, E. Bertin, G. Anselmi'
 foreground_image_set_url: https://data1.wwtassets.org/feeds/euclid/ensci_euclid20241015a/L{1}X{2}Y{3}.png
 name: Mosaic of Euclid observations in the Southern Sky
-ra_hr: 6.148648164355929
+ra_hr: 6.149160842213017
 thumbnail: https://data1.wwtassets.org/feeds/euclid/ensci_euclid20241015a/thumb.jpg
 zoom_level: 102.85625872585655
 ---
@@ -1551,7 +1551,7 @@ classification: ''
 constellation: COL
 cxstatus: skip
 data_set_type: Sky
-dec_deg: -35.21424715257454
+dec_deg: -35.2146002081301
 description: 'This image displays an area of the mosaic released by ESA’s Euclid space
   telescope on 15 October 2024. The area is zoomed in three times compared to the
   large mosaic. This patch of the Southern Sky shows numerous stars in our own Milky
@@ -1575,7 +1575,7 @@ description: 'This image displays an area of the mosaic released by ESA’s Eucl
   Image processing by J.-C. Cuillandre, E. Bertin, G. Anselmi'
 foreground_image_set_url: https://data1.wwtassets.org/feeds/euclid/ensci_euclid20241015b/L{1}X{2}Y{3}.png
 name: Euclid’s extragalactic view in Southern Sky patch
-ra_hr: 6.214612741372387
+ra_hr: 6.2146010682554635
 thumbnail: https://data1.wwtassets.org/feeds/euclid/ensci_euclid20241015b/thumb.jpg
 zoom_level: 29.323020374569275
 ---
@@ -1584,7 +1584,7 @@ classification: ''
 constellation: COL
 cxstatus: skip
 data_set_type: Sky
-dec_deg: -33.82678737836347
+dec_deg: -33.82693904503014
 description: 'This image shows an area of the mosaic released by ESA’s Euclid space
   telescope on 15 October 2024. The area is zoomed in twelve times compared to the
   large mosaic. In the middle left, spiral galaxy NGC 2188 is visible edge-on at a
@@ -1606,7 +1606,7 @@ description: 'This image shows an area of the mosaic released by ESA’s Euclid 
   Image processing by J.-C. Cuillandre, E. Bertin, G. Anselmi'
 foreground_image_set_url: https://data1.wwtassets.org/feeds/euclid/ensci_euclid20241015c/L{1}X{2}Y{3}.png
 name: Euclid sees spiral galaxy NGC 2188 and galaxy cluster Abell 3381
-ra_hr: 6.167065024984624
+ra_hr: 6.167077530682395
 thumbnail: https://data1.wwtassets.org/feeds/euclid/ensci_euclid20241015c/thumb.jpg
 zoom_level: 7.341933911248356
 ---
@@ -1615,7 +1615,7 @@ classification: ''
 constellation: COL
 cxstatus: skip
 data_set_type: Sky
-dec_deg: -33.51996369453204
+dec_deg: -33.5202778611987
 description: 'This image shows an area of the mosaic released by ESA’s Euclid space
   telescope on 15 October 2024. The area is zoomed in 36 times compared to the large
   mosaic. In this image, the core of galaxy cluster Abell 3381 is visible, 678 million
@@ -1638,7 +1638,7 @@ description: 'This image shows an area of the mosaic released by ESA’s Euclid 
   Image processing by J.-C. Cuillandre, E. Bertin, G. Anselmi'
 foreground_image_set_url: https://data1.wwtassets.org/feeds/euclid/ensci_euclid20241015d/L{1}X{2}Y{3}.png
 name: Euclid captures core of Abell 3381 galaxy cluster
-ra_hr: 6.1680867670360415
+ra_hr: 6.168117864378727
 thumbnail: https://data1.wwtassets.org/feeds/euclid/ensci_euclid20241015d/thumb.jpg
 zoom_level: 2.448814890633436
 ---
@@ -1647,7 +1647,7 @@ classification: ''
 constellation: COL
 cxstatus: skip
 data_set_type: Sky
-dec_deg: -33.63735781884573
+dec_deg: -33.63737059662351
 description: 'This image shows an area of the mosaic released by ESA’s Euclid space
   telescope on 15 October 2024. The area is zoomed in 150 times compared to the large
   mosaic. On the left of the image, Euclid captured two galaxies (called ESO 364-G035
@@ -1670,7 +1670,7 @@ description: 'This image shows an area of the mosaic released by ESA’s Euclid 
   Image processing by J.-C. Cuillandre, E. Bertin, G. Anselmi'
 foreground_image_set_url: https://data1.wwtassets.org/feeds/euclid/ensci_euclid20241015e/L{1}X{2}Y{3}.png
 name: Euclid spots interacting galaxies
-ra_hr: 6.16518595573597
+ra_hr: 6.1652062410260084
 thumbnail: https://data1.wwtassets.org/feeds/euclid/ensci_euclid20241015e/thumb.jpg
 zoom_level: 0.6120241619570638
 ---
@@ -1679,7 +1679,7 @@ classification: ''
 constellation: COL
 cxstatus: skip
 data_set_type: Sky
-dec_deg: -33.6370843376252
+dec_deg: -33.63756017095853
 description: 'This image shows an area of the mosaic released by ESA’s Euclid space
   telescope on 15 October 2024. The area is zoomed in 600 times compared to the large
   mosaic. In this image, a single spiral galaxy (called ESO 364-G036) is visible in
@@ -1701,7 +1701,7 @@ description: 'This image shows an area of the mosaic released by ESA’s Euclid 
   Image processing by J.-C. Cuillandre, E. Bertin, G. Anselmi'
 foreground_image_set_url: https://data1.wwtassets.org/feeds/euclid/ensci_euclid20241015f/L{1}X{2}Y{3}.png
 name: Euclid beholds a distant swirling spiral galaxy
-ra_hr: 6.1667315377184755
+ra_hr: 6.1667694169541285
 thumbnail: https://data1.wwtassets.org/feeds/euclid/ensci_euclid20241015f/thumb.jpg
 zoom_level: 0.14828817998943306
 ---

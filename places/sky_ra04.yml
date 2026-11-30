@@ -1497,7 +1497,7 @@ classification: ''
 constellation: DOR
 cxstatus: skip
 data_set_type: Sky
-dec_deg: -55.78061943568938
+dec_deg: -55.78093332457827
 description: 'The Dorado Group of galaxies is one of the richest galaxy groups in
   the southern hemisphere. Here, Euclid captures signs of galaxies evolving and merging
   ‘in action’, with beautiful tidal tails and shells visible as a result of ongoing
@@ -1550,7 +1550,7 @@ description: 'The Dorado Group of galaxies is one of the richest galaxy groups i
   during data analysis, they do not cause any problem for the science goals.'
 foreground_image_set_url: https://data1.wwtassets.org/feeds/euclid/ensci_euclid20240523b/L{1}X{2}Y{3}.png
 name: Euclid’s view of the Dorado group of galaxies
-ra_hr: 4.267581215076213
+ra_hr: 4.2676228704371635
 thumbnail: https://data1.wwtassets.org/feeds/euclid/ensci_euclid20240523b/thumb.jpg
 zoom_level: 6.969202632
 ---
@@ -1559,7 +1559,7 @@ classification: ''
 constellation: HOR
 cxstatus: skip
 data_set_type: Sky
-dec_deg: -48.429534378777774
+dec_deg: -48.429895212111106
 description: 'This is Euclid’s Deep Field South. After only one observation, the space
   telescope already spotted more than 11 million galaxies in this field. In the coming
   years, Euclid will make more observations of this field to reach its full depth.
@@ -1579,7 +1579,7 @@ description: 'This is Euclid’s Deep Field South. After only one observation, t
   Image processing by J.-C. Cuillandre, E. Bertin, G. Anselmi'
 foreground_image_set_url: https://data1.wwtassets.org/feeds/euclid/ensci_euclid20250319f/L{1}X{2}Y{3}.png
 name: Euclid Deep Field South – Preview
-ra_hr: 4.0821513664953395
+ra_hr: 4.0821627809876055
 thumbnail: https://data1.wwtassets.org/feeds/euclid/ensci_euclid20250319f/thumb.jpg
 zoom_level: 82.20548219999998
 ---
