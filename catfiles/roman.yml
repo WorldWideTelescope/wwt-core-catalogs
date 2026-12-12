@@ -1,0 +1,17 @@
+browseable: true
+children:
+- place 7f779f7d-fb08-41f6-b4af-4b44c4285287
+- place c65a574c-5c96-40f9-baa7-537ff46225b7
+- place 7c59e217-ae8b-4460-87cd-348d75f6da33
+- place c46f1ea7-592d-4625-9d32-30ddb2bb1a08
+- place 350e1b34-cc84-4468-8c9d-6a734f63c50e
+- place 4fedda9c-9dc0-49ec-ad8e-78122bb5ebfb
+- place d3cd124a-33e4-481c-858f-65e0ccd83d3b
+- place 7eb80dd7-3c6e-4732-80fc-cf7a338d9abd
+- place d774b7cb-7233-469f-80d8-256c9874dc2d
+- place 3072f199-5a8b-4707-b620-a7551452ed07
+group: Explorer
+name: Roman
+searchable: true
+thumbnail: http://data1.wwtassets.org/cosmicds-data/roman/thumb.jpg
+type: Sky
