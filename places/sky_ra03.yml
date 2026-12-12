@@ -3050,6 +3050,110 @@ name: Pleiades
 ra_hr: 3.783333333333333
 zoom_level: 23.459999999999997
 ---
+_uuid: d774b7cb-7233-469f-80d8-256c9874dc2d
+classification: ''
+constellation: HOR
+cxstatus: skip
+data_set_type: Sky
+dec_deg: -52.591613478243005
+description: This deep-field image from NASA’s Nancy Grace Roman Space Telescope centers
+  on Abell 3128, a galaxy cluster with a few hundred members located about 800 million
+  light-years away. It’s the only one of Roman’s first images that includes detailed
+  wavelength patterns called spectra, which encode a wealth of information about cosmic
+  objects such as their distance and composition. A handful of foreground stars in
+  our own galaxy, easily visible by their pointy diffraction spikes, photobomb hundreds
+  of thousands of galaxies strewn throughout the background. The spiky star patterns
+  appear because of the way bright light sources interact with the telescope’s primary
+  mirror and struts that support the secondary mirror. The wide variety of galaxies
+  represented, some of which can be seen interacting with each other, showcases how
+  Roman will study galaxy demographics. The image captures a small section of the
+  cosmic web, which Roman will image a much larger portion of as part of its upcoming
+  High-Latitude Wide-Area Survey to probe dark matter and dark energy. Displaying
+  the future survey at full resolution would require more than half a million 4K televisions
+  — enough to cover 45 city blocks.
+foreground_image_set_url: https://data1.wwtassets.org/cosmicds-data/abell3128/{1}/{3}/{3}_{2}.png
+name: Abell 3128
+ra_hr: 3.5099759489095335
+thumbnail: https://data1.wwtassets.org/cosmicds-data/abell3128/thumb.jpg
+zoom_level: 6.471542502348151
+---
+_uuid: 3072f199-5a8b-4707-b620-a7551452ed07
+classification: ''
+constellation: HOR
+cxstatus: skip
+data_set_type: Sky
+dec_deg: -52.591613478243005
+description: This version includes data from Roman's grism (G150), which spreads the
+  light of each object into a short spectrum. This deep-field image from NASA’s Nancy
+  Grace Roman Space Telescope centers on Abell 3128, a galaxy cluster with a few hundred
+  members located about 800 million light-years away. It’s the only one of Roman’s
+  first images that includes detailed wavelength patterns called spectra, which encode
+  a wealth of information about cosmic objects such as their distance and composition.
+  A handful of foreground stars in our own galaxy, easily visible by their pointy
+  diffraction spikes, photobomb hundreds of thousands of galaxies strewn throughout
+  the background. The spiky star patterns appear because of the way bright light sources
+  interact with the telescope’s primary mirror and struts that support the secondary
+  mirror. The wide variety of galaxies represented, some of which can be seen interacting
+  with each other, showcases how Roman will study galaxy demographics. The image captures
+  a small section of the cosmic web, which Roman will image a much larger portion
+  of as part of its upcoming High-Latitude Wide-Area Survey to probe dark matter and
+  dark energy. Displaying the future survey at full resolution would require more
+  than half a million 4K televisions — enough to cover 45 city blocks.
+foreground_image_set_url: https://data1.wwtassets.org/cosmicds-data/abell3128grism/{1}/{3}/{3}_{2}.png
+name: Abell 3128 (grism spectra)
+ra_hr: 3.5099759489095335
+thumbnail: https://data1.wwtassets.org/cosmicds-data/abell3128grism/thumb.jpg
+zoom_level: 6.471542502348151
+---
+_uuid: d3cd124a-33e4-481c-858f-65e0ccd83d3b
+classification: ''
+constellation: FOR
+cxstatus: skip
+data_set_type: Sky
+dec_deg: -37.247199598191
+description: 'This image from NASA’s Nancy Grace Roman Space Telescope showcases a
+  galactic odd couple. Located about 65 million light-years away, the pair includes
+  the textbook spiral galaxy NGC 1317 just right of center and the lenticular galaxy
+  NGC 1316, better known as Fornax A, in the middle. The haze of stars and concentric
+  shells surrounding Fornax A signals a complicated merger history. Since Fornax A
+  has interesting features across the electromagnetic spectrum, from a surplus of
+  exploding stars called type Ia supernovae to radio lobes from its central black
+  hole, it’s an excellent target for different missions to study in a variety of wavelengths.
+  Roman’s broad view helps offer context by capturing the galaxy’s cosmic ecosystem:
+  Other telescopes would have to stitch together over a hundred images across more
+  than a month of observations to cover what Roman captured in just 9 hours in a single
+  frame with similar resolution.'
+foreground_image_set_url: https://data1.wwtassets.org/cosmicds-data/fornaxa/{1}/{3}/{3}_{2}.png
+name: Fornax A (NGC 1316)
+ra_hr: 3.378778303931733
+thumbnail: https://data1.wwtassets.org/cosmicds-data/fornaxa/thumb.jpg
+zoom_level: 6.225854638336027
+---
+_uuid: 7eb80dd7-3c6e-4732-80fc-cf7a338d9abd
+classification: ''
+constellation: FOR
+cxstatus: skip
+data_set_type: Sky
+dec_deg: -37.247199598191
+description: 'This version has extra contrast to bring out fainter structure. This
+  image from NASA’s Nancy Grace Roman Space Telescope showcases a galactic odd couple.
+  Located about 65 million light-years away, the pair includes the textbook spiral
+  galaxy NGC 1317 just right of center and the lenticular galaxy NGC 1316, better
+  known as Fornax A, in the middle. The haze of stars and concentric shells surrounding
+  Fornax A signals a complicated merger history. Since Fornax A has interesting features
+  across the electromagnetic spectrum, from a surplus of exploding stars called type
+  Ia supernovae to radio lobes from its central black hole, it’s an excellent target
+  for different missions to study in a variety of wavelengths. Roman’s broad view
+  helps offer context by capturing the galaxy’s cosmic ecosystem: Other telescopes
+  would have to stitch together over a hundred images across more than a month of
+  observations to cover what Roman captured in just 9 hours in a single frame with
+  similar resolution.'
+foreground_image_set_url: https://data1.wwtassets.org/cosmicds-data/fornaxacontrast/{1}/{3}/{3}_{2}.png
+name: Fornax A (NGC 1316) (extra contrast)
+ra_hr: 3.378778303931733
+thumbnail: https://data1.wwtassets.org/cosmicds-data/fornaxacontrast/thumb.jpg
+zoom_level: 6.225854638336027
+---
 _uuid: f84f30f7-24ce-42dd-ab50-79047e203eda
 classification: ''
 constellation: PER

@@ -3075,6 +3075,54 @@ name: NGC 3311 in Hydra Cluster of Galaxies
 ra_hr: 10.6118225
 zoom_level: 0.871831403894357
 ---
+_uuid: 7f779f7d-fb08-41f6-b4af-4b44c4285287
+classification: ''
+constellation: CAR
+cxstatus: skip
+data_set_type: Sky
+dec_deg: -58.57641600347699
+description: This billion-pixel image taken by NASA’s Nancy Grace Roman Space Telescope
+  captures a star-studded section of the Carina Nebula Complex. While it would have
+  taken previous telescopes over a month to cover such a large swath in similar resolution,
+  Roman assembled this mini mosaic in just 9 hours. The observatory’s infrared vision
+  helps astronomers peer through dust that blocks optical telescopes, revealing more
+  of the nebula’s structure. Near the center of the image, massive stars blasting
+  high-energy radiation have sculpted a bubble, called Gum 31. Scattered all around
+  it throughout the mosaic, millions of colorful stars with splintery diffraction
+  spikes speckle the nebula’s billowing clouds of dust and gas. In the coming years,
+  Roman will view the entire nebula as well as its surroundings, including a 10,000
+  light-year-long swath of the spiral arm it resides in, as part of the mission’s
+  Galactic Plane Survey.
+foreground_image_set_url: https://data1.wwtassets.org/cosmicds-data/gum31/{1}/{3}/{3}_{2}.png
+name: Gum 31 in the Carina Nebula
+ra_hr: 10.637011999134668
+thumbnail: https://data1.wwtassets.org/cosmicds-data/gum31/thumb.jpg
+zoom_level: 8.852939403797084
+---
+_uuid: c65a574c-5c96-40f9-baa7-537ff46225b7
+classification: ''
+constellation: CAR
+cxstatus: skip
+data_set_type: Sky
+dec_deg: -58.57641600347699
+description: This version has extra contrast to bring out fainter structure. This
+  billion-pixel image taken by NASA’s Nancy Grace Roman Space Telescope captures a
+  star-studded section of the Carina Nebula Complex. While it would have taken previous
+  telescopes over a month to cover such a large swath in similar resolution, Roman
+  assembled this mini mosaic in just 9 hours. The observatory’s infrared vision helps
+  astronomers peer through dust that blocks optical telescopes, revealing more of
+  the nebula’s structure. Near the center of the image, massive stars blasting high-energy
+  radiation have sculpted a bubble, called Gum 31. Scattered all around it throughout
+  the mosaic, millions of colorful stars with splintery diffraction spikes speckle
+  the nebula’s billowing clouds of dust and gas. In the coming years, Roman will view
+  the entire nebula as well as its surroundings, including a 10,000 light-year-long
+  swath of the spiral arm it resides in, as part of the mission’s Galactic Plane Survey.
+foreground_image_set_url: https://data1.wwtassets.org/cosmicds-data/gum31contrast/{1}/{3}/{3}_{2}.png
+name: Gum 31 in the Carina Nebula (extra contrast)
+ra_hr: 10.637011999134668
+thumbnail: https://data1.wwtassets.org/cosmicds-data/gum31contrast/thumb.jpg
+zoom_level: 8.852939403797084
+---
 _uuid: d890af84-23f1-4ccd-a919-2b478b89b9e1
 classification: ''
 constellation: LMI

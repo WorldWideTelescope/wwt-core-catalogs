@@ -6725,6 +6725,63 @@ name: Witch Head Nebula
 ra_hr: 5.045833333333333
 zoom_level: 56.39666666666667
 ---
+_uuid: c46f1ea7-592d-4625-9d32-30ddb2bb1a08
+classification: ''
+constellation: DOR
+cxstatus: skip
+data_set_type: Sky
+dec_deg: -69.50666524450202
+description: The Large Magellanic Cloud, imaged here by NASA’s Nancy Grace Roman Space
+  Telescope, is a satellite galaxy of our Milky Way. The Roman team targeted it for
+  calibration purposes, and then spent a little extra observation time to reveal its
+  dense “bar” of stars in all its glory. The Large Magellanic Cloud is so large and
+  near that it spans a sky area twice as tall and 10 times wider than a full moon
+  covers, making it time-consuming for telescopes with smaller views to observe large
+  sections of it. Roman spent about 28 hours imaging it with all eight filters, amassing
+  1.4 terabytes of data. The observation captured 10 to 15 million stars, including
+  variable stars that dim and brighten very regularly, along with dense star clusters
+  and a smattering of more distant background galaxies.
+foreground_image_set_url: https://data1.wwtassets.org/cosmicds-data/lmcbar/{1}/{3}/{3}_{2}.png
+name: Large Magellanic Cloud Bar
+ra_hr: 5.355854921063999
+thumbnail: https://data1.wwtassets.org/cosmicds-data/lmcbar/thumb.jpg
+zoom_level: 9.714972514145073
+---
+_uuid: 350e1b34-cc84-4468-8c9d-6a734f63c50e
+classification: ''
+constellation: ORI
+cxstatus: skip
+data_set_type: Sky
+dec_deg: -5.4165547980258
+description: This image of the Orion Nebula from NASA’s Nancy Grace Roman Space Telescope
+  is made up of eight fields of view stitched together. It showcases a busy hub of
+  star and planet formation. While it would have taken previous telescopes up to a
+  few weeks to image this area in similar optical and infrared resolution and depth,
+  Roman did it in just 11 hours during an opening in the commissioning schedule.
+foreground_image_set_url: https://data1.wwtassets.org/cosmicds-data/orionnebula/{1}/{3}/{3}_{2}.png
+name: Orion Nebula
+ra_hr: 5.590314117808466
+thumbnail: https://data1.wwtassets.org/cosmicds-data/orionnebula/thumb.jpg
+zoom_level: 18.02562335797939
+---
+_uuid: 4fedda9c-9dc0-49ec-ad8e-78122bb5ebfb
+classification: ''
+constellation: ORI
+cxstatus: skip
+data_set_type: Sky
+dec_deg: -5.4165547980258
+description: This version has extra contrast to bring out fainter structure. This
+  image of the Orion Nebula from NASA’s Nancy Grace Roman Space Telescope is made
+  up of eight fields of view stitched together. It showcases a busy hub of star and
+  planet formation. While it would have taken previous telescopes up to a few weeks
+  to image this area in similar optical and infrared resolution and depth, Roman did
+  it in just 11 hours during an opening in the commissioning schedule.
+foreground_image_set_url: https://data1.wwtassets.org/cosmicds-data/orionnebulacontrast/{1}/{3}/{3}_{2}.png
+name: Orion Nebula (extra contrast)
+ra_hr: 5.590314117808466
+thumbnail: https://data1.wwtassets.org/cosmicds-data/orionnebulacontrast/thumb.jpg
+zoom_level: 18.02562335797939
+---
 _uuid: b01e8024-e951-4a35-bdd2-78c47d35cec5
 classification: ''
 constellation: TAU

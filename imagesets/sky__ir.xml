@@ -17287,6 +17287,273 @@ Image description: An image of a young star-forming region filled with wispy blu
   </ImageSet>
   <ImageSet
     BandPass="IR"
+    BaseDegreesPerTile="0.9900070248223353"
+    BaseTileLevel="0"
+    BottomsUp="False"
+    CenterX="52.649639233643"
+    CenterY="-52.591613478243"
+    DataSetType="Sky"
+    ElevationModel="False"
+    FileType=".png"
+    Generic="False"
+    Name="Abell 3128"
+    Projection="Tan"
+    QuadTreeMap=""
+    Rotation="-75.47796714578351"
+    Sparse="True"
+    StockSet="False"
+    TileLevels="7"
+    Url="https://data1.wwtassets.org/cosmicds-data/abell3128/{1}/{3}/{3}_{2}.png"
+    WidthFactor="2"
+    Xcxstatus="skip"
+  >
+    <Credits>NASA, Caltech/IPAC, STScI; Image Processing: Robert Hurt (Caltech/IPAC), Alyssa Pagan (STScI), Joseph DePasquale (STScI), Dario Fadda (STScI), Vihang Mehta (Caltech/IPAC), Maxime Rizzo (NASA-GSFC)</Credits>
+    <CreditsUrl>https://science.nasa.gov/asset/roman/abell-3128/</CreditsUrl>
+    <ThumbnailUrl>https://data1.wwtassets.org/cosmicds-data/abell3128/thumb.jpg</ThumbnailUrl>
+  </ImageSet>
+  <ImageSet
+    BandPass="IR"
+    BaseDegreesPerTile="0.9900070248223353"
+    BaseTileLevel="0"
+    BottomsUp="False"
+    CenterX="52.649639233643"
+    CenterY="-52.591613478243"
+    DataSetType="Sky"
+    ElevationModel="False"
+    FileType=".png"
+    Generic="False"
+    Name="Abell 3128 (grism spectra)"
+    Projection="Tan"
+    QuadTreeMap=""
+    Rotation="-75.47796714578351"
+    Sparse="True"
+    StockSet="False"
+    TileLevels="7"
+    Url="https://data1.wwtassets.org/cosmicds-data/abell3128grism/{1}/{3}/{3}_{2}.png"
+    WidthFactor="2"
+    Xcxstatus="skip"
+  >
+    <Credits>NASA, Caltech/IPAC, STScI; Image Processing: Robert Hurt (Caltech/IPAC), Alyssa Pagan (STScI), Joseph DePasquale (STScI), Dario Fadda (STScI), Vihang Mehta (Caltech/IPAC), Maxime Rizzo (NASA-GSFC)</Credits>
+    <CreditsUrl>https://science.nasa.gov/asset/roman/abell-3128/</CreditsUrl>
+    <ThumbnailUrl>https://data1.wwtassets.org/cosmicds-data/abell3128grism/thumb.jpg</ThumbnailUrl>
+  </ImageSet>
+  <ImageSet
+    BandPass="IR"
+    BaseDegreesPerTile="1.001244654315546"
+    BaseTileLevel="0"
+    BottomsUp="False"
+    CenterX="50.681674558976"
+    CenterY="-37.247199598191"
+    DataSetType="Sky"
+    ElevationModel="False"
+    FileType=".png"
+    Generic="False"
+    Name="Fornax A (NGC 1316)"
+    OffsetX="1.5277780980156647e-05"
+    Projection="Tan"
+    QuadTreeMap=""
+    Rotation="-57.02596112803168"
+    Sparse="True"
+    StockSet="False"
+    TileLevels="7"
+    Url="https://data1.wwtassets.org/cosmicds-data/fornaxa/{1}/{3}/{3}_{2}.png"
+    WidthFactor="2"
+    Xcxstatus="skip"
+  >
+    <Credits>NASA, STScI, Caltech/IPAC; Image Processing: Alyssa Pagan (STScI), Joseph DePasquale (STScI), Robert Hurt (Caltech/IPAC), Dario Fadda (STScI), Maxime Rizzo (NASA-GSFC)</Credits>
+    <CreditsUrl>https://science.nasa.gov/asset/roman/fornax-a/</CreditsUrl>
+    <ThumbnailUrl>https://data1.wwtassets.org/cosmicds-data/fornaxa/thumb.jpg</ThumbnailUrl>
+  </ImageSet>
+  <ImageSet
+    BandPass="IR"
+    BaseDegreesPerTile="1.001244654315546"
+    BaseTileLevel="0"
+    BottomsUp="False"
+    CenterX="50.681674558976"
+    CenterY="-37.247199598191"
+    DataSetType="Sky"
+    ElevationModel="False"
+    FileType=".png"
+    Generic="False"
+    Name="Fornax A (NGC 1316) (extra contrast)"
+    OffsetX="1.5277780980156647e-05"
+    Projection="Tan"
+    QuadTreeMap=""
+    Rotation="-57.02596112803168"
+    Sparse="True"
+    StockSet="False"
+    TileLevels="7"
+    Url="https://data1.wwtassets.org/cosmicds-data/fornaxacontrast/{1}/{3}/{3}_{2}.png"
+    WidthFactor="2"
+    Xcxstatus="skip"
+  >
+    <Credits>NASA, STScI, Caltech/IPAC; Image Processing: Alyssa Pagan (STScI), Joseph DePasquale (STScI), Robert Hurt (Caltech/IPAC), Dario Fadda (STScI), Maxime Rizzo (NASA-GSFC)</Credits>
+    <CreditsUrl>https://science.nasa.gov/asset/roman/fornax-a/</CreditsUrl>
+    <ThumbnailUrl>https://data1.wwtassets.org/cosmicds-data/fornaxacontrast/thumb.jpg</ThumbnailUrl>
+  </ImageSet>
+  <ImageSet
+    BandPass="IR"
+    BaseDegreesPerTile="4.004977777778363"
+    BaseTileLevel="0"
+    BottomsUp="False"
+    CenterX="269.012781144"
+    CenterY="-28.4497401326"
+    DataSetType="Sky"
+    ElevationModel="False"
+    FileType=".png"
+    Generic="False"
+    Name="Milky Way Galactic Center"
+    OffsetX="-1.31589027777797"
+    OffsetY="-1.280048611111298"
+    Projection="Tan"
+    QuadTreeMap=""
+    Rotation="119.56351499999981"
+    Sparse="True"
+    StockSet="False"
+    TileLevels="9"
+    Url="https://data1.wwtassets.org/cosmicds-data/galacticcenter/{1}/{3}/{3}_{2}.png"
+    WidthFactor="2"
+    Xcxstatus="skip"
+  >
+    <Credits>NASA, STScI, Caltech/IPAC; Image Processing: Alyssa Pagan (STScI), Joseph DePasquale (STScI), Robert Hurt (Caltech/IPAC), Dario Fadda (STScI), Maxime Rizzo (NASA-GSFC)</Credits>
+    <CreditsUrl>https://science.nasa.gov/asset/roman/galactic-center/</CreditsUrl>
+    <Description>{"shape": [107819, 97501, 3]}</Description>
+    <ThumbnailUrl>https://data1.wwtassets.org/cosmicds-data/galacticcenter/thumb.jpg</ThumbnailUrl>
+  </ImageSet>
+  <ImageSet
+    BandPass="IR"
+    BaseDegreesPerTile="2.0024291911790444"
+    BaseTileLevel="0"
+    BottomsUp="False"
+    CenterX="159.55517998702"
+    CenterY="-58.576416003477"
+    DataSetType="Sky"
+    ElevationModel="False"
+    FileType=".png"
+    Generic="False"
+    Name="Gum 31 in the Carina Nebula"
+    Projection="Tan"
+    QuadTreeMap=""
+    Rotation="79.71775960115177"
+    Sparse="True"
+    StockSet="False"
+    TileLevels="8"
+    Url="https://data1.wwtassets.org/cosmicds-data/gum31/{1}/{3}/{3}_{2}.png"
+    WidthFactor="2"
+    Xcxstatus="skip"
+  >
+    <Credits>NASA, STScI, Caltech/IPAC; Image Processing: Joseph DePasquale (STScI), Alyssa Pagan (STScI), Robert Hurt (Caltech/IPAC), Dario Fadda (STScI), Maxime Rizzo (NASA-GSFC)</Credits>
+    <CreditsUrl>https://science.nasa.gov/asset/roman/carina-nebula-complex/</CreditsUrl>
+    <ThumbnailUrl>https://data1.wwtassets.org/cosmicds-data/gum31/thumb.jpg</ThumbnailUrl>
+  </ImageSet>
+  <ImageSet
+    BandPass="IR"
+    BaseDegreesPerTile="2.0024291911790444"
+    BaseTileLevel="0"
+    BottomsUp="False"
+    CenterX="159.55517998702"
+    CenterY="-58.576416003477"
+    DataSetType="Sky"
+    ElevationModel="False"
+    FileType=".png"
+    Generic="False"
+    Name="Gum 31 in the Carina Nebula (extra contrast)"
+    Projection="Tan"
+    QuadTreeMap=""
+    Rotation="79.71775960115177"
+    Sparse="True"
+    StockSet="False"
+    TileLevels="8"
+    Url="https://data1.wwtassets.org/cosmicds-data/gum31contrast/{1}/{3}/{3}_{2}.png"
+    WidthFactor="2"
+    Xcxstatus="skip"
+  >
+    <Credits>NASA, STScI, Caltech/IPAC; Image Processing: Joseph DePasquale (STScI), Alyssa Pagan (STScI), Robert Hurt (Caltech/IPAC), Dario Fadda (STScI), Maxime Rizzo (NASA-GSFC)</Credits>
+    <CreditsUrl>https://science.nasa.gov/asset/roman/carina-nebula-complex/</CreditsUrl>
+    <ThumbnailUrl>https://data1.wwtassets.org/cosmicds-data/gum31contrast/thumb.jpg</ThumbnailUrl>
+  </ImageSet>
+  <ImageSet
+    BandPass="IR"
+    BaseDegreesPerTile="2.0024911248169066"
+    BaseTileLevel="0"
+    BottomsUp="False"
+    CenterX="80.33782381596"
+    CenterY="-69.506665244502"
+    DataSetType="Sky"
+    ElevationModel="False"
+    FileType=".png"
+    Generic="False"
+    Name="Large Magellanic Cloud Bar"
+    OffsetX="1.527779483655477e-05"
+    OffsetY="-1.527779483655477e-05"
+    Projection="Tan"
+    QuadTreeMap=""
+    Rotation="82.14281753744582"
+    Sparse="True"
+    StockSet="False"
+    TileLevels="8"
+    Url="https://data1.wwtassets.org/cosmicds-data/lmcbar/{1}/{3}/{3}_{2}.png"
+    WidthFactor="2"
+    Xcxstatus="skip"
+  >
+    <Credits>NASA, STScI, Caltech/IPAC; Image Processing: Alyssa Pagan (STScI), Joseph DePasquale (STScI), Robert Hurt (Caltech/IPAC), Dario Fadda (STScI), Maxime Rizzo (NASA-GSFC), Rachel Akeson (Caltech/IPAC), Andrea Bellini (STScI)</Credits>
+    <CreditsUrl>https://science.nasa.gov/asset/roman/large-magellanic-cloud/</CreditsUrl>
+    <ThumbnailUrl>https://data1.wwtassets.org/cosmicds-data/lmcbar/thumb.jpg</ThumbnailUrl>
+  </ImageSet>
+  <ImageSet
+    BandPass="IR"
+    BaseDegreesPerTile="2.0022197167034412"
+    BaseTileLevel="0"
+    BottomsUp="False"
+    CenterX="83.854711767127"
+    CenterY="-5.4165547980258"
+    DataSetType="Sky"
+    ElevationModel="False"
+    FileType=".png"
+    Generic="False"
+    Name="Orion Nebula"
+    Projection="Tan"
+    QuadTreeMap=""
+    Rotation="29.888635518427844"
+    Sparse="True"
+    StockSet="False"
+    TileLevels="8"
+    Url="https://data1.wwtassets.org/cosmicds-data/orionnebula/{1}/{3}/{3}_{2}.png"
+    WidthFactor="2"
+    Xcxstatus="skip"
+  >
+    <Credits>NASA, STScI, Caltech/IPAC; Image Processing: Joseph DePasquale (STScI), Robert Hurt (Caltech/IPAC), Alyssa Pagan (STScI), Dario Fadda (STScI), Maxime Rizzo (NASA-GSFC)</Credits>
+    <CreditsUrl>https://science.nasa.gov/asset/roman/orion-nebula/</CreditsUrl>
+    <ThumbnailUrl>https://data1.wwtassets.org/cosmicds-data/orionnebula/thumb.jpg</ThumbnailUrl>
+  </ImageSet>
+  <ImageSet
+    BandPass="IR"
+    BaseDegreesPerTile="2.0022197167034412"
+    BaseTileLevel="0"
+    BottomsUp="False"
+    CenterX="83.854711767127"
+    CenterY="-5.4165547980258"
+    DataSetType="Sky"
+    ElevationModel="False"
+    FileType=".png"
+    Generic="False"
+    Name="Orion Nebula (extra contrast)"
+    Projection="Tan"
+    QuadTreeMap=""
+    Rotation="29.888635518427844"
+    Sparse="True"
+    StockSet="False"
+    TileLevels="8"
+    Url="https://data1.wwtassets.org/cosmicds-data/orionnebulacontrast/{1}/{3}/{3}_{2}.png"
+    WidthFactor="2"
+    Xcxstatus="skip"
+  >
+    <Credits>NASA, STScI, Caltech/IPAC; Image Processing: Joseph DePasquale (STScI), Robert Hurt (Caltech/IPAC), Alyssa Pagan (STScI), Dario Fadda (STScI), Maxime Rizzo (NASA-GSFC)</Credits>
+    <CreditsUrl>https://science.nasa.gov/asset/roman/orion-nebula/</CreditsUrl>
+    <ThumbnailUrl>https://data1.wwtassets.org/cosmicds-data/orionnebulacontrast/thumb.jpg</ThumbnailUrl>
+  </ImageSet>
+  <ImageSet
+    BandPass="IR"
     BaseDegreesPerTile="0.01488371624132608"
     BaseTileLevel="0"
     BottomsUp="False"
