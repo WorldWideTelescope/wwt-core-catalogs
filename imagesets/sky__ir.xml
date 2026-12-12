@@ -19710,6 +19710,34 @@ Image description: An image of a young star-forming region filled with wispy blu
   </ImageSet>
   <ImageSet
     BandPass="IR"
+    BaseDegreesPerTile="0.56885248"
+    BaseTileLevel="0"
+    BottomsUp="False"
+    CenterX="160.93907718052193"
+    CenterY="-59.68291098366351"
+    DataSetType="Sky"
+    ElevationModel="False"
+    FileType=".png"
+    Generic="False"
+    Name="Heavyweight stars at the heart of the Carina Nebula"
+    OffsetX="4.34e-06"
+    Projection="Tan"
+    QuadTreeMap=""
+    Rotation="51.860000000000134"
+    Sparse="True"
+    StockSet="False"
+    TileLevels="8"
+    Url="https://data1.wwtassets.org/feeds/jwst/potm2611a/L{1}X{2}Y{3}.png"
+    WidthFactor="2"
+    Xcorepipe_ids="jwst|potm2611a"
+    Xcxstatus="queue:jwst"
+  >
+    <Credits>ESA/Webb, NASA &amp; CSA, M. Reiter</Credits>
+    <CreditsUrl>https://esawebb.org/images/potm2611a/</CreditsUrl>
+    <ThumbnailUrl>https://data1.wwtassets.org/feeds/jwst/potm2611a/thumb.jpg</ThumbnailUrl>
+  </ImageSet>
+  <ImageSet
+    BandPass="IR"
     BaseDegreesPerTile="0.017770217174656905"
     BaseTileLevel="0"
     BottomsUp="False"
@@ -22106,6 +22134,34 @@ Image description: An image of a young star-forming region filled with wispy blu
     <Credits>NASA, ESA, CSA, STScI. Image Processing: J. Depasquale (STScI).</Credits>
     <CreditsUrl>https://esawebb.org/images/weic2622d/</CreditsUrl>
     <ThumbnailUrl>https://data1.wwtassets.org/feeds/jwst/weic2622d/thumb.jpg</ThumbnailUrl>
+  </ImageSet>
+  <ImageSet
+    BandPass="IR"
+    BaseDegreesPerTile="0.1267336603944402"
+    BaseTileLevel="0"
+    BottomsUp="False"
+    CenterX="350.85823609742494"
+    CenterY="58.81753571741255"
+    DataSetType="Sky"
+    ElevationModel="False"
+    FileType=".png"
+    Generic="False"
+    Name="Cassiopeia A (MIRI image, 2026)"
+    OffsetX="1.547041752861819e-05"
+    Projection="Tan"
+    QuadTreeMap=""
+    Rotation="41.22000000000003"
+    Sparse="True"
+    StockSet="False"
+    TileLevels="4"
+    Url="https://data1.wwtassets.org/feeds/jwst/weic2624a/L{1}X{2}Y{3}.png"
+    WidthFactor="2"
+    Xcorepipe_ids="jwst|weic2624a"
+    Xcxstatus="queue:jwst"
+  >
+    <Credits>NASA, ESA, CSA, T. Temim (Columbia University), R. Arendt (UMBC), D. Milisavljevic (Purdue University). Image Processing: J. DePasquale (STScI).</Credits>
+    <CreditsUrl>https://esawebb.org/images/weic2624a/</CreditsUrl>
+    <ThumbnailUrl>https://data1.wwtassets.org/feeds/jwst/weic2624a/thumb.jpg</ThumbnailUrl>
   </ImageSet>
   <ImageSet
     BandPass="IR"

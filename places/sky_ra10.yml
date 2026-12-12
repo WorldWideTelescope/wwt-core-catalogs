@@ -4173,6 +4173,78 @@ ra_hr: 10.418232027776282
 thumbnail: https://data1.wwtassets.org/feeds/jwst/potm2608c/thumb.jpg
 zoom_level: 0.34301136215671374
 ---
+_uuid: e9f34840-dab8-44bc-bc95-2e827828bf73
+classification: ''
+constellation: CAR
+data_set_type: Sky
+dec_deg: -59.682904889916486
+description: 'The misty panorama revealed in the latest ESA/Webb Picture of the Month
+  comes to us from the Carina Nebula, 7500 light-years away in the eponymous constellation
+  Carina (the Keel). Previous images from this part of the sky include the Treasure
+  Chest Nebula and the Cosmic Cliffs. The Carina Nebula is known for its impressive
+  nebulae filled with newly forming stars, as well as massive, highly-evolved stars
+  that exert a significant influence on that environment. In this image from Webb’s
+  Near-Infrared Camera (NIRCam), which spans an area of more than 40 light-years,
+  an enormous column of thick gas and dust evaporates into wisps before a group of
+  stars. The prominent star in that group, the rightmost, large bright blue star,
+  is a heavyweight named WR 25. WR 25 is a triple star system that contains two O-stars,
+  the hottest and brightest class of star, and a Wolf-Rayet star. Wolf-Rayet stars
+  are rare and extreme, exceptionally hot and with intense, chemically-processed stellar
+  winds. They occur as a stage in the life of some massive stars, soon before they
+  go supernova. The Wolf-Rayet star in WR 25 is around sixty times as massive as our
+  Sun, and over a million times as luminous. The combined force of the ultraviolet
+  radiation and fierce stellar winds from WR 25 and its fellow O-type stars has sculpted
+  the narrow clumps and pillars of gas that stretch up from the golden clouds to the
+  right. Darker, reddish colours indicate light emitted by molecular hydrogen, seen
+  in the wispy clouds extending all the way to the left. Though they appear faint
+  and misty here, these clouds block visible light and would be dark and opaque to
+  the naked eye. With Webb, we can see right through them to survey the stars within.
+  The darkest, most dense globules of gas are called Bok globules. Zoom in around
+  the centre of this image, and in some of these globules you will spot faint orange
+  dots. These are protostars, still partially embedded in their gaseous nurseries
+  and protected while they continue to evolve. Other globules are so dense, or their
+  stars are so young, that nothing can be seen even with Webb’s penetrating infrared
+  imaging. The destructive influence of the massive stars in the Carina Nebula will
+  eventually disperse these pillars and globules, putting an end to its star formation.
+  At the same time, those stars give generously to the next generations. Stars as
+  massive as WR 25 have very short lifetimes of only a few million years, and will
+  be long outlived by their cooler, less extreme kin. The stellar winds that they
+  give off — especially Wolf-Rayet stars like WR 25 — enrich the gas clouds where
+  protostars form, contributing to the development of planets in circumstellar disks.
+  With so many extreme stars and budding protostars so close together, a region like
+  this is the perfect place to study how stars and planetary systems are shaped by
+  their environment. The stars that appear in this image aren’t all so extreme as
+  WR 25, however. In the bottom-centre, a glowing red bowtie-shaped cloud with a star
+  right in the middle stands out. Astronomers suspect that this is a planetary nebula
+  behind the Carina Nebula, owing to its symmetric and bipolar shape around its central
+  star, and the presence of ionised hydrogen emission from the pale red clouds within
+  the dark red ridges and arcs. A planetary nebula is created when a star similar
+  in mass to our Sun reaches the end of its life; it swells up to become a massive
+  red giant, then sheds its outer layers, creating a beautiful but short-lived nebula
+  around it. The star is left as a white dwarf. The data for this image comes from
+  an observing programme (#5408, PI: M. Reiter) which focused on this and a variety
+  of other sites within the Carina Nebula. This survey aimed to discover jets and
+  outflows emitted from young stellar objects, several of which are already known
+  from surveys made with the NASA/ESA Hubble Space Telescope. With Webb’s sensitive
+  instruments and ability to pierce the thick clouds, combined with the density of
+  star formation in this nearby nebula, researchers hope to build a sample of hundreds
+  of these outflows and explore the cycle of stellar death and birth in Carina. [Image
+  Description: A star-forming nebula. The right side is filled with a mountain of
+  bright orange clouds of gas. On the left is a cluster of bright blue stars, some
+  very large with six long spikes around them (caused by the telescope’s optics).
+  In between, the stars’ light has reduced the orange clouds to small, skinny pillars
+  and long floating globules of gas, many with tiny yellow protostars in them, as
+  well as fuzzy dark red clouds of gas in the background.] Links Close-up of planetary
+  nebula Close-up of bright protostar Close-up of protostar in gas globule Close-up
+  of protostars in gas pillars Image on NASA Flickr Pan video: WR 25 in the Carina
+  Nebula Zoom video: WR 25 in the Carina Nebula Space Sparks #33: WR 25 in the Carina
+  Nebula'
+foreground_image_set_url: https://data1.wwtassets.org/feeds/jwst/potm2611a/L{1}X{2}Y{3}.png
+name: Heavyweight stars at the heart of the Carina Nebula
+ra_hr: 10.729271908855942
+thumbnail: https://data1.wwtassets.org/feeds/jwst/potm2611a/thumb.jpg
+zoom_level: 0.9929312399999999
+---
 _uuid: cd5a546d-772b-4cd8-a5e6-68773382c753
 classification: ''
 constellation: CAR

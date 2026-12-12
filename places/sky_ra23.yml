@@ -2353,6 +2353,35 @@ ra_hr: 23.680947991644253
 thumbnail: https://data1.wwtassets.org/feeds/jwst/weic2409a/thumb.jpg
 zoom_level: 0.3274756934531572
 ---
+_uuid: 093b21f1-3695-431e-82b9-ca90c4fb2535
+classification: ''
+constellation: CAS
+data_set_type: Sky
+dec_deg: 58.81755754829107
+description: 'The James Webb Space Telescope reveals the hot dust that makes up the
+  supernova remnant Cassiopeia A (Cas A). The three regions that were observed to
+  map the dust composition carries information about the structure of the star that
+  exploded. Two of the targeted areas were inside Cas A’s reverse-shocked region,
+  where an inward-moving shock wave collides with debris thrown outward by the supernova.
+  Webb observed that the ejecta in one of the two contained mostly silica dust, while
+  the other was dominated by carbon dust. The third target was the “Green Monster,”
+  a structure first discovered by Webb, which was found to be rich in complex magnesium
+  silicates. By studying these elements in clumps of dust and gas, Webb found evidence
+  of a shell merger, a process in which the layers inside Cas A’s original star mixed
+  before the explosion. [Image description: A colourful, roughly circular supernova
+  remnant, named Cassiopeia A, set on the black background of space. There are many
+  orange and green filaments with smoke-like consistencies that extend from the centre
+  toward the edges of the frame. The green filaments loosely weave throughout the
+  remnant and compose much of the edge of the remnant, while, between the centre and
+  the edges, the orange filaments are more densely packed into an irregular ring-like
+  shape. Toward the top right and bottom left of the dense, orange filaments, there
+  are light blue pockets of gas and dust.]'
+foreground_image_set_url: https://data1.wwtassets.org/feeds/jwst/weic2624a/L{1}X{2}Y{3}.png
+name: Cassiopeia A (MIRI image, 2026)
+ra_hr: 23.39054888744654
+thumbnail: https://data1.wwtassets.org/feeds/jwst/weic2624a/thumb.jpg
+zoom_level: 0.8347527890091803
+---
 _uuid: da5c5f52-2e56-4e72-bbf6-c0e5dbd4aeaf
 classification: ''
 constellation: PEG
