@@ -19738,6 +19738,34 @@ Image description: An image of a young star-forming region filled with wispy blu
   </ImageSet>
   <ImageSet
     BandPass="IR"
+    BaseDegreesPerTile="0.06319210838397238"
+    BaseTileLevel="0"
+    BottomsUp="False"
+    CenterX="22.37481163751564"
+    CenterY="-73.56116892214189"
+    DataSetType="Sky"
+    ElevationModel="False"
+    FileType=".png"
+    Generic="False"
+    Name="NGC 602 (MIRI image)"
+    OffsetX="1.5427760835930756e-05"
+    Projection="Tan"
+    QuadTreeMap=""
+    Rotation="2.2999999999999883"
+    Sparse="True"
+    StockSet="False"
+    TileLevels="3"
+    Url="https://data1.wwtassets.org/feeds/jwst/potm2612a/L{1}X{2}Y{3}.png"
+    WidthFactor="2"
+    Xcorepipe_ids="jwst|potm2612a"
+    Xcxstatus="queue:jwst"
+  >
+    <Credits>ESA/Webb, NASA &amp; CSA, P. Zeidler, E. Sabbi, A. Nota</Credits>
+    <CreditsUrl>https://esawebb.org/images/potm2612a/</CreditsUrl>
+    <ThumbnailUrl>https://data1.wwtassets.org/feeds/jwst/potm2612a/thumb.jpg</ThumbnailUrl>
+  </ImageSet>
+  <ImageSet
+    BandPass="IR"
     BaseDegreesPerTile="0.017770217174656905"
     BaseTileLevel="0"
     BottomsUp="False"
