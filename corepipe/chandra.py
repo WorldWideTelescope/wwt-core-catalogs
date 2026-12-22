@@ -12,9 +12,9 @@ no (or only position-only) AVM, so positioning comes from one of two places:
    small JPEG, rescaled to the TIFF size).
 2. A sidecar FITS header ``<feed_dir>/<wcs_dir>/<id>.fits`` holding a TAN WCS
    in FITS (bottom-up) pixel convention for the downloaded image. These are
-   made by registering the image against a reference with AVM/FITS WCS
-   (``feeds/chandra/_assessment/scripts/register.py``). A sidecar wins over
-   embedded AVM, so a bad AVM tag can be overridden.
+   made by registering the image against a reference with AVM/FITS WCS, and
+   are not kept in this repository. A sidecar wins over embedded AVM,
+   so a bad AVM tag can be overridden.
 
 Candidate IDs are ``<year>-<slug>``, e.g. ``2026-m101``.
 
@@ -210,7 +210,7 @@ def _f(v):
 def sidecar_image_wcs(hdr):
     """WCS for a registration sidecar, in the image's own (top-down) pixel convention.
 
-    The sidecars (``register.py``) are written in the FITS convention, with y counting
+    The sidecars are written in the FITS convention, with y counting
     up from the bottom row. Images loaded from JPEG/PNG/TIFF count rows down from the
     top, so the y axis is flipped here: CRPIX2 -> H + 1 - CRPIX2 and the second
     column of the CD matrix changes sign. Handing toasty the sidecar unchanged makes

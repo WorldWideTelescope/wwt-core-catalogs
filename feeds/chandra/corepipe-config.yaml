@@ -8,7 +8,7 @@ publish_url_prefix: https://data1.wwtassets.org/feeds/chandra/
 
 # The Chandra photo album is not a Djangoplicity site. Releases since ~2018
 # mostly lack AVM: images without full AVM WCS need a registered sidecar WCS
-# in `wcs/<id>.fits` (see _assessment/README.md) before process-todos.
+# in `wcs/<id>.fits` before process-todos. Sidecars aren't kept in the repo.
 chandra:
   base_url: https://chandra.harvard.edu/photo/
   first_year: 2018
